@@ -17,7 +17,7 @@ window.ANORA_I18N = {
     privacy:"Your answers are sent privately to ANORA AGENCY. Nothing is published.",
     next:"Continue", prev:"Back", send:"Send my application", sending:"Sending…", required:"This answer is required.",
     done_t:"Thank you.", done_p:"Your application has reached our team. If your profile is a match, we will contact you by phone or direct message.",
-    follow:"Follow ANORA on Instagram", err_send:"Something went wrong. Please try again, or DM “JOIN” on Instagram."},
+    tg_channel:"Join our Telegram channel", follow:"Follow ANORA on Instagram", err_send:"Something went wrong. Please try again, or DM “JOIN” on Instagram."},
 
   fr:{dm_t:"Dernière étape : envoie-la-nous.", dm_p:"Tes réponses sont copiées. Instagram s’ouvre sur notre profil : colle-les dans le message et envoie.", dm_btn:"Ouvrir Instagram", dm_tg:"Tu préfères Telegram ? Colle-les ici →", name:"Français",
     title:"Candidature · ANORA AGENCY", back:"Retour au site", kicker:"Candidature créatrice OnlyFans", t1:"Deviens", t2:"créatrice.",
@@ -35,7 +35,7 @@ window.ANORA_I18N = {
     privacy:"Tes réponses sont envoyées en privé à ANORA AGENCY. Rien n’est publié.",
     next:"Continuer", prev:"Retour", send:"Envoyer ma candidature", sending:"Envoi…", required:"Cette réponse est obligatoire.",
     done_t:"Merci.", done_p:"Ta candidature est bien arrivée chez nous. Si ton profil correspond, on te contacte par téléphone ou en message privé.",
-    follow:"Suivre ANORA sur Instagram", err_send:"Un problème est survenu. Réessaie, ou envoie « JOIN » en message privé sur Instagram."},
+    tg_channel:"Rejoins notre canal Telegram", follow:"Suivre ANORA sur Instagram", err_send:"Un problème est survenu. Réessaie, ou envoie « JOIN » en message privé sur Instagram."},
 
   es:{dm_t:"Último paso: envíanosla.", dm_p:"Tus respuestas están copiadas. Instagram se abre en nuestro perfil: pégalas en el mensaje y envía.", dm_btn:"Abrir Instagram", dm_tg:"¿Prefieres Telegram? Pégalas aquí →", name:"Español",
     title:"Solicitud · ANORA AGENCY", back:"Volver al sitio", kicker:"Solicitud creadora OnlyFans", t1:"Hazte", t2:"creadora.",
@@ -53,7 +53,7 @@ window.ANORA_I18N = {
     privacy:"Tus respuestas se envían de forma privada a ANORA AGENCY. No se publica nada.",
     next:"Continuar", prev:"Atrás", send:"Enviar mi solicitud", sending:"Enviando…", required:"Esta respuesta es obligatoria.",
     done_t:"Gracias.", done_p:"Tu solicitud ha llegado a nuestro equipo. Si tu perfil encaja, te contactaremos por teléfono o mensaje directo.",
-    follow:"Seguir a ANORA en Instagram", err_send:"Algo salió mal. Inténtalo de nuevo o envía “JOIN” por mensaje directo en Instagram."},
+    tg_channel:"Únete a nuestro canal de Telegram", follow:"Seguir a ANORA en Instagram", err_send:"Algo salió mal. Inténtalo de nuevo o envía “JOIN” por mensaje directo en Instagram."},
 
   pt:{dm_t:"Último passo: envia-nos.", dm_p:"As tuas respostas foram copiadas. O Instagram abre no nosso perfil: cola-as na mensagem e envia.", dm_btn:"Abrir o Instagram", dm_tg:"Preferes o Telegram? Cola-as aqui →", name:"Português",
     title:"Candidatura · ANORA AGENCY", back:"Voltar ao site", kicker:"Candidatura criadora OnlyFans", t1:"Torna-te", t2:"criadora.",
@@ -71,7 +71,7 @@ window.ANORA_I18N = {
     privacy:"As tuas respostas são enviadas em privado à ANORA AGENCY. Nada é publicado.",
     next:"Continuar", prev:"Voltar", send:"Enviar candidatura", sending:"A enviar…", required:"Esta resposta é obrigatória.",
     done_t:"Obrigado.", done_p:"A tua candidatura chegou à nossa equipa. Se o teu perfil corresponder, contactamos-te por telefone ou mensagem privada.",
-    follow:"Seguir a ANORA no Instagram", err_send:"Algo correu mal. Tenta de novo, ou envia “JOIN” por mensagem privada no Instagram."},
+    tg_channel:"Junta-te ao nosso canal no Telegram", follow:"Seguir a ANORA no Instagram", err_send:"Algo correu mal. Tenta de novo, ou envia “JOIN” por mensagem privada no Instagram."},
 
   de:{dm_t:"Letzter Schritt: schick sie uns.", dm_p:"Deine Antworten sind kopiert. Instagram öffnet sich auf unserem Profil: füge sie in die Nachricht ein und sende sie.", dm_btn:"Instagram öffnen", dm_tg:"Lieber Telegram? Dort einfügen →", name:"Deutsch",
     title:"Bewerbung · ANORA AGENCY", back:"Zurück zur Website", kicker:"Bewerbung als OnlyFans-Creatorin", t1:"Werde", t2:"Creatorin.",
@@ -89,7 +89,7 @@ window.ANORA_I18N = {
     privacy:"Deine Antworten gehen vertraulich an ANORA AGENCY. Nichts wird veröffentlicht.",
     next:"Weiter", prev:"Zurück", send:"Bewerbung senden", sending:"Wird gesendet…", required:"Diese Antwort ist erforderlich.",
     done_t:"Danke.", done_p:"Deine Bewerbung ist bei unserem Team angekommen. Wenn dein Profil passt, melden wir uns telefonisch oder per Direktnachricht.",
-    follow:"ANORA auf Instagram folgen", err_send:"Etwas ist schiefgelaufen. Versuche es erneut oder schreib „JOIN“ per DM auf Instagram."},
+    tg_channel:"Tritt unserem Telegram-Kanal bei", follow:"ANORA auf Instagram folgen", err_send:"Etwas ist schiefgelaufen. Versuche es erneut oder schreib „JOIN“ per DM auf Instagram."},
 
   it:{dm_t:"Ultimo passo: inviacela.", dm_p:"Le tue risposte sono copiate. Instagram si apre sul nostro profilo: incollale nel messaggio e invia.", dm_btn:"Apri Instagram", dm_tg:"Preferisci Telegram? Incollale qui →", name:"Italiano",
     title:"Candidatura · ANORA AGENCY", back:"Torna al sito", kicker:"Candidatura creator OnlyFans", t1:"Diventa", t2:"creator.",
@@ -107,7 +107,7 @@ window.ANORA_I18N = {
     privacy:"Le tue risposte vengono inviate in privato ad ANORA AGENCY. Nulla viene pubblicato.",
     next:"Continua", prev:"Indietro", send:"Invia la candidatura", sending:"Invio…", required:"Questa risposta è obbligatoria.",
     done_t:"Grazie.", done_p:"La tua candidatura è arrivata al nostro team. Se il tuo profilo è adatto, ti contatteremo per telefono o messaggio privato.",
-    follow:"Segui ANORA su Instagram", err_send:"Qualcosa è andato storto. Riprova, oppure scrivi “JOIN” in DM su Instagram."},
+    tg_channel:"Unisciti al nostro canale Telegram", follow:"Segui ANORA su Instagram", err_send:"Qualcosa è andato storto. Riprova, oppure scrivi “JOIN” in DM su Instagram."},
 
   ru:{dm_t:"Последний шаг: отправь нам.", dm_p:"Твои ответы скопированы. Instagram откроется на нашем профиле: вставь их в сообщение и отправь.", dm_btn:"Открыть Instagram", dm_tg:"Удобнее Telegram? Вставь их туда →", name:"Русский",
     title:"Анкета · ANORA AGENCY", back:"Вернуться на сайт", kicker:"Анкета креатора OnlyFans", t1:"Стань", t2:"креатором.",
@@ -125,7 +125,7 @@ window.ANORA_I18N = {
     privacy:"Твои ответы конфиденциально отправляются в ANORA AGENCY. Ничего не публикуется.",
     next:"Далее", prev:"Назад", send:"Отправить анкету", sending:"Отправка…", required:"Это обязательный вопрос.",
     done_t:"Спасибо.", done_p:"Твоя анкета получена. Если твой профиль нам подходит, мы свяжемся с тобой по телефону или в личных сообщениях.",
-    follow:"Подписаться на ANORA в Instagram", err_send:"Что-то пошло не так. Попробуй ещё раз или напиши «JOIN» в Instagram."},
+    tg_channel:"Подписаться на наш канал в Telegram", follow:"Подписаться на ANORA в Instagram", err_send:"Что-то пошло не так. Попробуй ещё раз или напиши «JOIN» в Instagram."},
 
   tr:{dm_t:"Son adım: bize gönder.", dm_p:"Yanıtların kopyalandı. Instagram profilimizde açılıyor: mesaja yapıştır ve gönder.", dm_btn:"Instagram’ı aç", dm_tg:"Telegram mı tercih edersin? Oraya yapıştır →", name:"Türkçe",
     title:"Başvuru · ANORA AGENCY", back:"Siteye dön", kicker:"OnlyFans içerik üreticisi başvurusu", t1:"İçerik üreticisi", t2:"ol.",
@@ -143,7 +143,7 @@ window.ANORA_I18N = {
     privacy:"Yanıtların gizli olarak ANORA AGENCY’ye gönderilir. Hiçbir şey yayınlanmaz.",
     next:"Devam", prev:"Geri", send:"Başvurumu gönder", sending:"Gönderiliyor…", required:"Bu soru zorunludur.",
     done_t:"Teşekkürler.", done_p:"Başvurun ekibimize ulaştı. Profilin uygunsa seninle telefonla veya özel mesajla iletişime geçeceğiz.",
-    follow:"ANORA’yı Instagram’da takip et", err_send:"Bir sorun oluştu. Tekrar dene ya da Instagram’dan “JOIN” yaz."},
+    tg_channel:"Telegram kanalımıza katıl", follow:"ANORA’yı Instagram’da takip et", err_send:"Bir sorun oluştu. Tekrar dene ya da Instagram’dan “JOIN” yaz."},
 
   ar:{dm_t:"الخطوة الأخيرة: أرسليه إلينا.", dm_p:"تم نسخ إجاباتكِ. يُفتح Instagram على حسابنا: الصقيها في الرسالة واضغطي إرسال.", dm_btn:"فتح Instagram", dm_tg:"تفضّلين Telegram؟ الصقيها هناك ←", name:"العربية", dir:"rtl",
     title:"طلب الانضمام · ANORA AGENCY", back:"العودة إلى الموقع", kicker:"طلب انضمام صانعة محتوى OnlyFans", t1:"كوني", t2:"صانعة محتوى.",
@@ -161,7 +161,7 @@ window.ANORA_I18N = {
     privacy:"تُرسل إجاباتكِ بسرية إلى ANORA AGENCY. لا يُنشر أي شيء.",
     next:"متابعة", prev:"رجوع", send:"إرسال الطلب", sending:"جارٍ الإرسال…", required:"هذه الإجابة مطلوبة.",
     done_t:"شكراً لكِ.", done_p:"وصل طلبكِ إلى فريقنا. إذا كان ملفكِ مناسباً، سنتواصل معكِ عبر الهاتف أو الرسائل الخاصة.",
-    follow:"تابعي ANORA على Instagram", err_send:"حدث خطأ ما. حاولي مرة أخرى، أو أرسلي “JOIN” في رسالة خاصة على Instagram."},
+    tg_channel:"انضمي إلى قناتنا على Telegram", follow:"تابعي ANORA على Instagram", err_send:"حدث خطأ ما. حاولي مرة أخرى، أو أرسلي “JOIN” في رسالة خاصة على Instagram."},
 
   zh:{dm_t:"最后一步：发给我们。", dm_p:"你的回答已复制。Instagram 将打开我们的主页：把回答粘贴到私信中并发送。", dm_btn:"打开 Instagram", dm_tg:"更喜欢 Telegram？粘贴到这里 →", name:"中文",
     title:"申请 · ANORA AGENCY", back:"返回网站", kicker:"OnlyFans 创作者申请", t1:"成为", t2:"创作者。",
@@ -179,5 +179,5 @@ window.ANORA_I18N = {
     privacy:"你的回答将私密发送给 ANORA AGENCY，不会公开任何内容。",
     next:"继续", prev:"返回", send:"提交申请", sending:"正在提交…", required:"此项为必填。",
     done_t:"谢谢。", done_p:"你的申请已送达我们的团队。如果你的条件合适，我们会通过电话或私信联系你。",
-    follow:"在 Instagram 关注 ANORA", err_send:"出了点问题。请重试，或在 Instagram 私信发送 “JOIN”。"}
+    tg_channel:"加入我们的 Telegram 频道", follow:"在 Instagram 关注 ANORA", err_send:"出了点问题。请重试，或在 Instagram 私信发送 “JOIN”。"}
 };

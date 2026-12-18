@@ -141,7 +141,8 @@
     document.getElementById("send-err").textContent = "";
     fetch(ENDPOINT, { method:"POST", headers:{ "Content-Type":"application/json" }, body: JSON.stringify(x) })
       .then(function(r){ return r.json().catch(function(){ return {}; }).then(function(j){ if (!r.ok || !j.ok) throw new Error(j.error||r.status); }); })
-      .then(function(){ showDone(t("done_t"), t("done_p"), t("follow"), "https://www.instagram.com/anora.lu/"); })
+      .then(function(){ showDone(t("done_t"), t("done_p"), t("follow"), "https://www.instagram.com/anora.lu/",
+        '<a class="alt alt--light" href="https://t.me/anoralu" target="_blank" rel="noopener">'+t("tg_channel")+'</a>'); })
       .catch(function(){
         sending = false; form.classList.remove("is-sending"); render();
         document.getElementById("send-err").textContent = t("err_send");
