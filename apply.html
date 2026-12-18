@@ -19,7 +19,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400;0,6..96,500;1,6..96,400&family=Mulish:wght@400;500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css?v=4">
 <link rel="stylesheet" href="apply.css?v=4">
-<script src="i18n.js?v=2" defer></script>
+<script src="i18n.js?v=3" defer></script>
 <script src="apply.js?v=3" defer></script>
 </head>
 <body class="ap">
@@ -85,8 +85,8 @@
         <p class="err" aria-live="polite"></p>
       </div>
       <div class="q">
-        <label for="q-address" data-i="q_address">Home address</label>
-        <textarea id="q-address" name="address" rows="3" autocomplete="street-address" required maxlength="400" data-ph="ph_address"></textarea>
+        <label for="q-address"><span data-i="q_address">Home address</span> <small data-i="optional">Optional</small></label>
+        <textarea id="q-address" name="address" rows="3" autocomplete="street-address" maxlength="400" data-ph="ph_address"></textarea>
         <p class="err" aria-live="polite"></p>
       </div>
     </fieldset>
@@ -131,7 +131,7 @@
         <textarea id="q-more" name="more" rows="5" maxlength="2000"></textarea>
       </div>
       <div class="q">
-        <label class="consent"><input type="checkbox" id="q-consent" required><span data-i="consent">I am 18 or older and I agree that ANORA AGENCY uses my answers only to review my application.</span></label>
+        <label class="consent"><input type="checkbox" id="q-consent" required><span data-i="consent">I am 18 or older. I agree that NS Development SARL-S (Luxembourg), which runs ANORA AGENCY, keeps my answers to review my application, for 6 months at most if it goes no further. I can ask to see or erase them at hello@anora.lu.</span></label>
         <p class="err" aria-live="polite"></p>
       </div>
       <p class="hp" aria-hidden="true"><label>Website <input type="text" name="website" tabindex="-1" autocomplete="off"></label></p>
