@@ -90,13 +90,51 @@
   }
   prev.addEventListener("click", function(){ if (cur>0) go(cur-1); });
 
+  /* ---------- photo facultative : réduite dans le navigateur (1600 px, JPEG) avant l'envoi ---------- */
+  var photoIn = document.getElementById("q-photo"), photoImg = document.getElementById("ph-img");
+  var photoPick = document.getElementById("ph-pick"), photoRm = document.getElementById("ph-rm"), photo = "";
+  function photoErr(msg){ setErr(photoIn.closest(".q"), msg); }
+  function setPhoto(v){
+    photo = v || "";
+    photoImg.style.backgroundImage = photo ? 'url("' + photo + '")' : "";
+    photoRm.hidden = !photo;
+    photoPick.setAttribute("data-i", photo ? "photo_change" : "photo_pick");
+    photoPick.textContent = t(photo ? "photo_change" : "photo_pick");
+  }
+  function shrink(file){
+    return new Promise(function(ok, ko){
+      var url = URL.createObjectURL(file), im = new Image();
+      im.onload = function(){
+        var max = 1600, w = im.naturalWidth, h = im.naturalHeight, k = Math.min(1, max / Math.max(w, h));
+        if (!w || !h){ URL.revokeObjectURL(url); return ko(); }
+        var c = document.createElement("canvas"); c.width = Math.round(w*k); c.height = Math.round(h*k);
+        var g = c.getContext("2d"); g.fillStyle = "#fff"; g.fillRect(0, 0, c.width, c.height); g.drawImage(im, 0, 0, c.width, c.height);
+        URL.revokeObjectURL(url);
+        var d = c.toDataURL("image/jpeg", 0.85);
+        if (d.length > 2600000) d = c.toDataURL("image/jpeg", 0.7);
+        d.indexOf("data:image/jpeg;base64,") === 0 ? ok(d) : ko();
+      };
+      im.onerror = function(){ URL.revokeObjectURL(url); ko(); };
+      im.src = url;
+    });
+  }
+  photoIn.addEventListener("change", function(){
+    var f = photoIn.files && photoIn.files[0];
+    photoIn.value = "";
+    photoErr("");
+    if (!f) return;
+    if (f.size > 25 * 1024 * 1024){ photoErr(t("photo_err")); return; }
+    shrink(f).then(setPhoto, function(){ setPhoto(""); photoErr(t("photo_err")); });
+  });
+  photoRm.addEventListener("click", function(){ setPhoto(""); photoErr(""); });
+
   /* ---------- envoi ---------- */
   function val(n){ var el=form.querySelector('[name="'+n+'"]:checked') || form.querySelector('[name="'+n+'"]'); return el ? el.value.trim() : ""; }
   function fr(d){ var p=d.split("-"); return p[2]+"/"+p[1]+"/"+p[0]; }
   function data(){
     return { name:val("name"), birth:birth.value, langs:val("langs"), ig:val("ig"), tt:val("tt"), phone:val("phone"),
       address:val("address"), tiktok:val("tiktok"), income:val("income"), nudity:val("nudity"), more:val("more"),
-      lang:D[lang].name, consent:document.getElementById("q-consent").checked,
+      photo:photo, lang:D[lang].name, consent:document.getElementById("q-consent").checked,
       website:(form.querySelector('[name="website"]')||{}).value||"" };
   }
   function summary(x){

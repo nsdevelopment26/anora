@@ -108,3 +108,14 @@
 .hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
 .done__extra{margin-top:18px}
 .done__extra:empty{display:none}
+
+/* photo facultative (19/12/2026) */
+.hint{margin:-4px 0 12px;font-size:15px;line-height:1.5;color:var(--gris)}
+.ph{display:flex;align-items:center;gap:16px}
+.ph__img{flex:none;width:84px;height:105px;border-radius:6px;background:#efe8da center/cover no-repeat;border:1px solid rgba(27,32,54,.18)}
+.ph__acts{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.ph__btn{display:inline-flex;align-items:center;min-height:48px;padding:0 18px;border-radius:4px;border:1px solid rgba(27,32,54,.35);background:#fffdf8;font:600 16px/1 var(--sans);color:var(--nuit);cursor:pointer;transition:border-color .3s,box-shadow .3s}
+.ph__btn:hover{border-color:var(--saphir)}
+.ph__file{position:absolute;width:1px;height:1px;opacity:0;pointer-events:none}
+.ph__file:focus-visible + .ph__rm,.ph__acts:focus-within .ph__btn{box-shadow:0 0 0 3px rgba(44,92,212,.2);border-color:var(--saphir)}
+.ph__rm{min-height:48px;padding:0 6px;background:none;border:0;font:600 15px/1 var(--sans);color:#b3261e;cursor:pointer;text-decoration:underline;text-underline-offset:3px}
