@@ -45,31 +45,31 @@
   .cover img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 50% 20%; transform: scale(1.06); animation: zoom 2.4s cubic-bezier(.2,.7,.2,1) forwards; }
   .cover::before { content: ""; position: absolute; inset: 0; z-index: 1; background: linear-gradient(180deg, rgba(22,19,42,.45) 0%, rgba(22,19,42,0) 26%, rgba(22,19,42,0) 48%, rgba(22,19,42,.82) 100%); }
   .cover > *:not(img) { position: relative; z-index: 2; }
-  .head { display: flex; justify-content: space-between; align-items: center; padding: 20px 24px 0; font-size: 10px; font-weight: 700; letter-spacing: .28em; text-transform: uppercase; }
+  .head { display: flex; justify-content: space-between; align-items: center; padding: 20px 24px 0; font-size: 11px; font-weight: 700; letter-spacing: .2em; text-transform: uppercase; }
   .head::after { content: ""; }
   .rule { height: 1px; background: currentColor; opacity: .55; margin: 10px 24px 0; }
   .cover .title { position: absolute; left: 24px; right: 24px; bottom: 26px; }
   .mark { width: 54px; display: block; margin-bottom: 18px; }
   h1 { font-family: var(--serif); font-style: italic; font-weight: 400; font-size: clamp(40px, 11.5vw, 54px); line-height: .95; letter-spacing: -.02em; margin: 0; }
-  .sub { margin-top: 14px; font-size: 10.5px; font-weight: 700; letter-spacing: .26em; text-transform: uppercase; opacity: .9; }
+  .sub { margin-top: 14px; font-size: 11px; font-weight: 700; letter-spacing: .2em; text-transform: uppercase; opacity: .9; }
 
   /* chiffres */
   .proof { display: grid; grid-template-columns: 1fr 1fr 1fr; border-bottom: 1px solid rgba(22,19,42,.18); margin: 0 24px; }
   .proof div { padding: 18px 0 16px; }
   .proof div + div { padding-left: 14px; border-left: 1px solid rgba(22,19,42,.18); }
   .proof b { display: block; font-family: var(--serif); font-weight: 400; font-size: 27px; line-height: 1; letter-spacing: -.02em; }
-  .proof span { display: block; margin-top: 6px; font-size: 9.5px; font-weight: 700; letter-spacing: .2em; text-transform: uppercase; opacity: .72; }
+  .proof span { display: block; margin-top: 6px; font-size: 11px; font-weight: 700; letter-spacing: .2em; text-transform: uppercase; opacity: .72; }
 
   /* bouton principal */
   .apply { display: flex; align-items: center; justify-content: space-between; margin: 22px 24px 8px; padding: 22px 22px 20px; background: var(--rose-fonce); color: #fff; position: relative; overflow: hidden; }
   .apply::before { content: ""; position: absolute; inset: 0; background: linear-gradient(105deg, transparent 30%, rgba(255,255,255,.28) 50%, transparent 70%); transform: translateX(-120%); animation: shine 4.5s ease-in-out 1.4s infinite; }
-  .apply small { display: block; font-size: 10px; font-weight: 700; letter-spacing: .26em; text-transform: uppercase; opacity: .9; }
+  .apply small { display: block; font-size: 11px; font-weight: 700; letter-spacing: .2em; text-transform: uppercase; opacity: .9; }
   .apply strong { display: block; margin-top: 6px; font-family: var(--serif); font-style: italic; font-weight: 400; font-size: 31px; line-height: 1; }
   .apply .arrow { font-size: 26px; transition: transform .25s; }
   .apply:active .arrow, .apply:hover .arrow { transform: translateX(6px); }
 
   /* liste */
-  .label { margin: 28px 24px 0; font-size: 10px; font-weight: 700; letter-spacing: .28em; text-transform: uppercase; color: var(--rose-fonce); }
+  .label { margin: 28px 24px 0; font-size: 11px; font-weight: 700; letter-spacing: .2em; text-transform: uppercase; color: var(--rose-fonce); }
   ul { list-style: none; margin: 8px 0 0; padding: 0 24px; }
   li a { display: grid; grid-template-columns: 34px 1fr auto; align-items: center; gap: 14px; padding: 17px 0; border-bottom: 1px solid rgba(22,19,42,.16); transition: padding-left .25s; }
   li a:hover, li a:active { padding-left: 6px; }
@@ -83,7 +83,7 @@
   /* pied */
   .foot { margin-top: 34px; padding: 30px 24px 40px; background: var(--encre); color: var(--papier); text-align: center; }
   .foot img { width: 120px; display: block; margin: 0 auto 16px; }
-  .foot p { margin: 0; font-size: 10px; font-weight: 700; letter-spacing: .26em; text-transform: uppercase; opacity: .82; }
+  .foot p { margin: 0; font-size: 11px; font-weight: 700; letter-spacing: .2em; text-transform: uppercase; opacity: .82; }
   .foot a { display: inline-block; margin-top: 12px; font-family: var(--serif); font-style: italic; font-size: 17px; border-bottom: 1px solid var(--rose); }
 
   /* apparition */
