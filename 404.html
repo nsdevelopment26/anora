@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>ANORA</title>
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#0d0d10">
+<meta property="og:title" content="ANORA">
+<meta property="og:image" content="https://anora.lu/img/og.jpg">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<style>
+  html, body { margin: 0; height: 100%; background: #0d0d10; color: #fff; font: 15px/1.5 -apple-system, system-ui, sans-serif; }
+  iframe { position: fixed; inset: 0; width: 100%; height: 100%; border: 0; display: block; }
+  .nf { display: none; min-height: 100%; align-items: center; justify-content: center; flex-direction: column; text-align: center; padding: 24px; }
+  .nf a { color: #fff; margin-top: 14px; }
+</style>
+</head>
+<body>
+<!--
+  Pages de liens des créatrices : anora.lu/<pseudo> (20/12/2026).
+  GitHub Pages sert ce fichier pour toute adresse inconnue. Si l'adresse ressemble à un pseudo,
+  la page de liens est affichée depuis le CRM (creator.nsdevelopment.lu/c/<pseudo>) en plein écran,
+  l'adresse anora.lu/<pseudo> reste dans la barre. Sinon : page introuvable.
+-->
+<div class="nf" id="nf"><div>Page introuvable.</div><a href="/">anora.lu</a></div>
+<script>
+(function () {
+  var slug = location.pathname.replace(/^\/+|\/+$/g, '').toLowerCase();
+  if (!/^[a-z0-9-]{3,40}$/.test(slug)) { document.getElementById('nf').style.display = 'flex'; return; }
+  var qs = new URLSearchParams(location.search);
+  var src = new URLSearchParams();
+  if (qs.get('utm_source')) src.set('utm_source', qs.get('utm_source'));
+  if (document.referrer) src.set('ref', document.referrer.slice(0, 300));
+  var f = document.createElement('iframe');
+  f.src = 'https://creator.nsdevelopment.lu/c/' + slug + (src.toString() ? '?' + src : '');
+  f.title = slug;
+  f.setAttribute('allow', 'clipboard-write');
+  document.body.appendChild(f);
+  document.title = slug + ' · ANORA';
+})();
+</script>
+</body>
+</html>
