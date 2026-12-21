@@ -119,3 +119,79 @@
 .ph__file{position:absolute;width:1px;height:1px;opacity:0;pointer-events:none}
 .ph__file:focus-visible + .ph__rm,.ph__acts:focus-within .ph__btn{box-shadow:0 0 0 3px rgba(44,92,212,.2);border-color:var(--saphir)}
 .ph__rm{min-height:48px;padding:0 6px;background:none;border:0;font:600 15px/1 var(--sans);color:#b3261e;cursor:pointer;text-decoration:underline;text-underline-offset:3px}
+
+/* ---------- identité v4 du site (21/12/2026) : ivoire, encre, accent bleu, logo officiel ---------- */
+.ap{
+  --ivory:#f5f1ea; --paper:#fbf9f5; --ink:#0d0d0f; --graphite:#232327; --muted:#6f6a62; --line:rgb(13 13 15 / .12); --accent:#2e55d6; --accent-d:#2443ad;
+  --nuit:var(--ink); --creme:var(--ivory); --encre:var(--ink); --gris:var(--muted);
+  --saphir:var(--accent); --saphir-d:var(--accent-d); --or:var(--accent); --or-d:var(--accent);
+  --serif:"Bodoni Moda","Didot","Bodoni 72",Georgia,serif;
+  --sans:"Geist",system-ui,-apple-system,sans-serif;
+  --mono:"Geist Mono",ui-monospace,monospace;
+  background:var(--ivory); color:var(--ink); font-family:var(--sans);
+}
+.ap ::selection{background:var(--ink);color:var(--ivory)}
+.ap__top{background:rgb(245 241 234 / .86);box-shadow:0 1px 0 var(--line)}
+.ap__back{font:500 14px/1 var(--sans);letter-spacing:0;color:var(--graphite)}
+.ap__back::before{color:var(--ink)}
+.ap__back:hover{color:var(--ink)}
+.ap__brand{flex-direction:row;gap:10px;color:var(--ink)}
+.ap__brand::after{display:none}
+.ap__brand svg{fill:currentColor;height:auto}
+.ap__brand .s{width:32px}
+.ap__brand .m{width:96px}
+.ap__lang svg{stroke:var(--ink)}
+.ap__lang select{color:var(--ink);border:1px solid var(--line);font:500 14px/1 var(--sans)}
+.ap__lang select:hover{border-color:var(--ink)}
+
+.ap__photo{border-radius:2px;box-shadow:0 40px 80px -40px rgb(13 13 15 / .45)}
+.ap__kicker{font:500 11px/1.4 var(--mono);letter-spacing:.16em;text-transform:uppercase;color:var(--muted)}
+.ap__title{margin-top:16px;font-weight:400;font-size:clamp(46px,5.6vw,84px);line-height:1.02;padding-bottom:.08em;text-shadow:none;color:var(--ink)}
+.ap__title em{color:var(--ink);font-style:italic}
+.ap__lede{color:var(--graphite);font-size:17px;line-height:1.6}
+
+.ap__form{background:var(--paper);border:1px solid var(--line);box-shadow:0 40px 90px -50px rgb(13 13 15 / .35);border-radius:4px}
+.ap__progress{background:var(--line)}
+.ap__progress span{background:var(--ink)}
+.ap__stepof{font:500 11px/1 var(--mono);letter-spacing:.16em;color:var(--muted)}
+.step__t{font-weight:400;font-size:clamp(34px,3.4vw,46px);line-height:1.08;padding-bottom:.06em;color:var(--ink)}
+.q > label:not(.consent),.q .lbl{font:500 15px/1.45 var(--sans);color:var(--ink)}
+.q small{color:var(--muted)}
+.q input[type=text],.q input[type=tel],.q input[type=date],.q textarea{font:400 16px/1.4 var(--sans);background:#fff;border:1px solid rgb(13 13 15 / .18);border-radius:8px}
+.q input::placeholder,.q textarea::placeholder{color:#8d877e}
+.q input:focus,.q textarea:focus{border-color:var(--ink);box-shadow:0 0 0 3px rgb(46 85 214 / .16)}
+.hint{color:var(--muted);font-weight:400}
+.opt span{background:#fff;border:1px solid rgb(13 13 15 / .18);border-radius:8px;font:400 15px/1.35 var(--sans)}
+.opt span::before{border-color:rgb(13 13 15 / .4)}
+.opt:hover span{border-color:var(--ink)}
+.opt input:checked + span{background:var(--ink);border-color:var(--ink);color:var(--ivory)}
+.opt input:checked + span::before{border-color:var(--ivory);background:var(--ivory);box-shadow:inset 0 0 0 3px var(--ink)}
+.opt input:focus-visible + span{outline:2px solid var(--accent)}
+.consent{font-size:14px;color:var(--graphite)}
+.consent input{accent-color:var(--ink)}
+.ap__privacy{font-size:13px;color:var(--muted)}
+.ap__nav{border-top:1px solid var(--line)}
+.ap__prev{font:500 15px/1 var(--sans);color:var(--graphite)}
+.ap__prev:hover{color:var(--ink)}
+.ph__img{background-color:#efe9df;border-color:var(--line)}
+.ph__btn{background:#fff;border:1px solid rgb(13 13 15 / .18);border-radius:8px;font:500 15px/1 var(--sans);color:var(--ink)}
+.ph__btn:hover{border-color:var(--ink)}
+
+.ap .btn{font:500 15px/1 var(--sans);letter-spacing:0;text-transform:none;padding:12px 12px 12px 26px;box-shadow:none}
+.ap .btn svg{width:32px;height:32px}
+.ap .btn--gold,.ap .btn--sapphire{background:var(--ink);color:var(--ivory)}
+.ap .btn--gold svg,.ap .btn--sapphire svg{background:var(--ivory);color:var(--ink)}
+.ap .btn--gold:hover,.ap .btn--sapphire:hover{background:var(--graphite);transform:translateY(-2px)}
+
+.ap__done{background:var(--paper);border:1px solid var(--line);border-radius:4px}
+.ap__done .mark svg{width:64px;height:auto;fill:var(--ink)}
+.ap__done h2{font-weight:400;color:var(--ink);line-height:1.08;padding-bottom:.06em}
+.ap__done p:not(.mark){color:var(--graphite)}
+@media (max-width:560px){
+  .ap__back{font-size:0;padding:12px 8px}
+  .ap__back::before{font-size:20px}
+  .ap__brand .s{width:30px}
+  .ap__brand .m{width:72px}
+  .ap__lang select{font-size:13px}
+  .ap__photo{width:150px;transform:none;border-radius:2px}
+}
