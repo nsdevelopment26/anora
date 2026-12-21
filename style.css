@@ -1,22 +1,20 @@
-/* ANORA AGENCY · styles de la page de candidature (apply.html). Couleurs passées en rose et bleu le 21/12/2026 :
-   les noms --or, --saphir, --nuit sont gardés pour ne rien casser, mais valent rose, bleu, encre. L'accueil utilise site.css.
-   Ancien en-tête :
+/* ANORA AGENCY · one-page
    DA de la grille Instagram du 17/12/2026 : saphir, or, crème, nuit.
    Didot (Apple) puis Bodoni Moda (Google) pour les titres ; Avenir Next puis Mulish pour le texte. */
 
 :root{
-  --saphir:#2E55D6;
-  --saphir-d:#2343B0;
-  --or:#E8508F;
-  --or-d:#C92F6C;          /* or lisible sur crème (contraste AA) */
-  --creme:#F7F1EA;
-  --creme-2:#F4D3DF;
-  --nuit:#16132A;
-  --nuit-2:#221D3D;
-  --encre:#16132A;
+  --saphir:#2c5cd4;
+  --saphir-d:#1e45a8;
+  --or:#c9a24a;
+  --or-d:#7d5f19;          /* or lisible sur crème (contraste AA) */
+  --creme:#f6f1e8;
+  --creme-2:#ece4d4;
+  --nuit:#0a1026;
+  --nuit-2:#121a3a;
+  --encre:#1b2036;
   --gris:#4a4f63;
-  --serif:"Bodoni Moda","Bodoni 72",Didot,Georgia,serif;
-  --sans:"Mulish",-apple-system,system-ui,sans-serif;
+  --serif:"Didot","Bodoni Moda","Bodoni 72",Georgia,serif;
+  --sans:"Avenir Next","Avenir","Mulish",system-ui,-apple-system,sans-serif;
   --st:env(safe-area-inset-top,0px);
   --sb:env(safe-area-inset-bottom,0px);
   --sl:env(safe-area-inset-left,0px);
@@ -46,14 +44,14 @@ html:has(.ns-progress){scroll-padding-top:80px}
 .mark--light{color:var(--creme)}
 
 /* ---------- boutons ---------- */
-.btn{display:inline-flex;align-items:center;gap:14px;padding:16px 18px 16px 28px;border-radius:0;font:600 15px/1 var(--sans);letter-spacing:.14em;text-transform:uppercase;text-decoration:none;transition:transform .5s var(--ns-ease),background .3s,color .3s,box-shadow .5s}
+.btn{display:inline-flex;align-items:center;gap:14px;padding:16px 18px 16px 28px;border-radius:999px;font:600 15px/1 var(--sans);letter-spacing:.14em;text-transform:uppercase;text-decoration:none;transition:transform .5s var(--ns-ease),background .3s,color .3s,box-shadow .5s}
 .btn q{quotes:"“" "”"}
-.btn svg{width:34px;height:34px;padding:8px;border-radius:0;fill:none;stroke:currentColor;stroke-width:2;transition:transform .5s var(--ns-ease)}
+.btn svg{width:34px;height:34px;padding:8px;border-radius:50%;fill:none;stroke:currentColor;stroke-width:2;transition:transform .5s var(--ns-ease)}
 .btn:hover svg{transform:translateX(4px)}
 .btn--gold{background:var(--or);color:var(--nuit);box-shadow:0 18px 40px -20px rgba(0,0,0,.55)}
 .btn--gold svg{background:var(--nuit);color:var(--or)}
-.btn--gold:hover{background:#F06AA2;transform:translateY(-2px)}
-.btn--sapphire{background:var(--saphir);color:var(--creme);box-shadow:0 18px 40px -20px rgba(22,19,42,.5)}
+.btn--gold:hover{background:#d8b45e;transform:translateY(-2px)}
+.btn--sapphire{background:var(--saphir);color:var(--creme);box-shadow:0 18px 40px -18px rgba(44,92,212,.9)}
 .btn--sapphire svg{background:var(--creme);color:var(--saphir)}
 .btn--sapphire:hover{background:var(--saphir-d);transform:translateY(-2px)}
 
