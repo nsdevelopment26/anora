@@ -162,9 +162,10 @@ html:not(.js) .intro, .no-intro .intro { display: none; }
 .menu__foot { display: flex; flex-wrap: wrap; gap: 14px 24px; font-size: 14px; color: var(--muted-d); }
 
 /* ---------- curseur (ordinateur) ---------- */
-.cursor { position: fixed; left: 0; top: 0; z-index: 140; pointer-events: none; width: 8px; height: 8px; margin: -4px 0 0 -4px; border-radius: 50%; background: var(--ink); mix-blend-mode: difference; filter: invert(1); transition: width .35s var(--ease), height .35s var(--ease), margin .35s var(--ease), opacity .3s; opacity: 0; }
+.cursor { position: fixed; left: 0; top: 0; z-index: 140; pointer-events: none; width: 0; height: 0; mix-blend-mode: difference; filter: invert(1); transition: opacity .3s; opacity: 0; }
+.cursor::before { content: ''; position: absolute; left: -27px; top: -27px; width: 54px; height: 54px; border-radius: 50%; background: var(--ink); transform: scale(.15); transition: transform .35s var(--ease); }
 .cursor.is-on { opacity: 1; }
-.cursor.is-big { width: 54px; height: 54px; margin: -27px 0 0 -27px; }
+.cursor.is-big::before { transform: scale(1); }
 @media (hover: none), (pointer: coarse) { .cursor { display: none; } }
 
 /* ---------- HERO ---------- */
@@ -263,7 +264,7 @@ html:not(.js) .intro, .no-intro .intro { display: none; }
 .eco__grid { display: grid; grid-template-columns: repeat(12, 1fr); column-gap: 20px; align-items: start; }
 .eco__list { grid-column: 1 / span 6; list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--line); counter-reset: eco; }
 .eco__item { border-bottom: 1px solid var(--line); }
-.eco__btn { width: 100%; display: grid; grid-template-columns: 52px 1fr 24px; align-items: center; gap: 12px; text-align: left; padding: clamp(16px, 2.2vh, 24px) 0; transition: padding .6s var(--ease), color .4s; }
+.eco__btn { width: 100%; display: grid; grid-template-columns: 52px 1fr 24px; align-items: center; gap: 12px; text-align: left; padding: clamp(16px, 2.2vh, 24px) 0; transition: color .4s; }
 .eco__btn .n { font: 500 11px/1 var(--mono); letter-spacing: .1em; color: var(--muted); }
 .eco__btn .t { font: 400 clamp(24px, 2.6vw, 40px)/1.05 var(--serif); letter-spacing: -.01em; transition: transform .6s var(--ease); }
 .eco__btn .pl { width: 14px; height: 14px; position: relative; justify-self: end; transition: transform .6s var(--ease); }
@@ -286,7 +287,7 @@ html:not(.js) .intro, .no-intro .intro { display: none; }
 .eco__cap { position: absolute; left: 0; right: 0; bottom: 0; z-index: 3; display: flex; justify-content: space-between; align-items: flex-end; padding: 18px 20px; color: var(--ivory); font: 500 11px/1.3 var(--mono); letter-spacing: .12em; text-transform: uppercase; background: linear-gradient(transparent, rgb(13 13 15 / .45)); }
 .eco__ui { position: absolute; inset: 0; display: grid; place-items: center; padding: 10%; background: var(--beige); }
 .eco__ui .card { width: 100%; background: var(--paper); border-radius: 14px; padding: 18px; box-shadow: 0 30px 60px -30px rgb(13 13 15 / .35); font-size: 13px; }
-.eco__ui .card h4 { font: 500 10px var(--mono); letter-spacing: .14em; text-transform: uppercase; color: var(--muted); margin: 0 0 14px; display: flex; justify-content: space-between; }
+.eco__ui .card__t { font: 500 10px var(--mono); letter-spacing: .14em; text-transform: uppercase; color: var(--muted); margin: 0 0 14px; display: flex; justify-content: space-between; }
 .eco__ui .row { display: flex; align-items: center; gap: 10px; padding: 9px 0; border-top: 1px solid var(--line); }
 .eco__ui .row b { flex: 1; font-weight: 500; }
 .eco__ui .row small { color: var(--muted); }
@@ -518,7 +519,7 @@ html:not(.js) .intro, .no-intro .intro { display: none; }
 .foot__tag p { font: 400 clamp(26px, 2.6vw, 40px)/1.08 var(--serif); margin: 0 0 26px; }
 .foot__col { grid-column: span 2; }
 .foot__col:first-of-type { grid-column: 8 / span 2; }
-.foot__col h4 { font: 500 10.5px/1 var(--mono); letter-spacing: .16em; text-transform: uppercase; color: var(--muted); margin: 0 0 18px; }
+.foot__col h2 { font: 500 10.5px/1 var(--mono); letter-spacing: .16em; text-transform: uppercase; color: var(--muted); margin: 0 0 18px; }
 .foot__col ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; font-size: 15px; }
 .foot__col a { opacity: .82; transition: opacity .3s; } .foot__col a:hover { opacity: 1; }
 .foot__mark { position: relative; display: block; width: 100%; }
