@@ -553,6 +553,7 @@ html:not(.js) .intro, .no-intro .intro { display: none; }
   .app__nav .bd { display: none; }
   .grid4 { grid-template-columns: repeat(2, 1fr); }
   .hero__inset { left: auto; right: -4%; bottom: -5%; width: 34%; }
+  .hero__chip { top: -5%; }  /* dégage le visage de la photo principale */
 }
 
 /* ---------- téléphone : compositions repensées ---------- */
@@ -626,6 +627,25 @@ html:not(.js) .intro, .no-intro .intro { display: none; }
   .demo-full .app__nav { width: 44px; flex: none; }
 }
 .eco__media-m { display: none; }
+
+/* ---------- OUVERTURE : toutes les femmes (21/12/2026) ---------- */
+.every { background: var(--paper); }
+.every__grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: clamp(12px, 1.6vw, 24px); padding-bottom: 56px; }
+.every__grid figure { margin: 0; aspect-ratio: 4/5; overflow: hidden; background: var(--beige); clip-path: inset(100% 0 0 0); transition: clip-path 1.3s var(--ease-io); }
+.every__grid figure:nth-child(even) { transform: translateY(56px); }
+.every__grid img { width: 100%; height: 100%; object-fit: cover; transform: scale(1.1); transition: transform 1.8s var(--ease), filter .6s var(--ease); }
+.every__grid.is-in figure { clip-path: inset(0); }
+.every__grid.is-in img { transform: scale(1); }
+.every__grid figure:nth-child(2) { transition-delay: .08s; } .every__grid figure:nth-child(3) { transition-delay: .16s; } .every__grid figure:nth-child(4) { transition-delay: .24s; }
+.every__grid figure:nth-child(5) { transition-delay: .12s; } .every__grid figure:nth-child(6) { transition-delay: .2s; } .every__grid figure:nth-child(7) { transition-delay: .28s; } .every__grid figure:nth-child(8) { transition-delay: .36s; }
+@media (hover: hover) { .every__grid figure:hover img { transform: scale(1.04); } }
+.every__note { font-size: 13px; color: var(--muted); margin: clamp(32px, 5vh, 56px) 0 0; }
+@media (max-width: 760px) {
+  .every__grid { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; scroll-padding-inline: var(--pad); margin: 0 calc(var(--pad) * -1); padding: 0 var(--pad) 8px; scrollbar-width: none; }
+  .every__grid::-webkit-scrollbar { display: none; }
+  .every__grid figure { flex: 0 0 64vw; scroll-snap-align: start; }
+  .every__grid figure:nth-child(even) { transform: none; }
+}
 
 /* ---------- mouvement réduit ---------- */
 @media (prefers-reduced-motion: reduce) {
