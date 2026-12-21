@@ -3,202 +3,424 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>ANORA AGENCY · OnlyFans management agency (OFM) · Luxembourg</title>
-<meta name="description" content="ANORA AGENCY is an OnlyFans management agency (OFM) based in Luxembourg, working with creators worldwide: OnlyFans strategy, traffic, chatting and account management. Now accepting new talent.">
-<meta name="theme-color" content="#0a1026">
+<title>ANORA AGENCY · OnlyFans & creator management, powered by our own technology · Luxembourg</title>
+<meta name="description" content="ANORA AGENCY is an independent creator management agency from Luxembourg, working worldwide. OnlyFans management, content strategy, growth and dedicated support, run on our own proprietary management platform. Now accepting new talent.">
+<meta name="theme-color" content="#F5F1EA">
 <meta name="color-scheme" content="light">
 <link rel="canonical" href="https://anora.lu/">
 <meta property="og:type" content="website">
-<meta property="og:title" content="ANORA AGENCY · Where creators become icons.">
-<meta property="og:description" content="OnlyFans management agency from Luxembourg, worldwide. Strategy · Growth · Chatting. Now accepting new OnlyFans talent.">
-<meta property="og:image" content="https://anora.lu/img/og.jpg">
+<meta property="og:site_name" content="ANORA AGENCY">
+<meta property="og:url" content="https://anora.lu/">
+<meta property="og:title" content="ANORA AGENCY · Your potential. Our infrastructure.">
+<meta property="og:description" content="Creator management, strategy and proprietary technology. OnlyFans management agency from Luxembourg, worldwide. Now accepting new talent.">
+<meta property="og:image" content="https://anora.lu/img/og-v4.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="ANORA AGENCY · Where creators become icons.">
-<meta name="twitter:description" content="OnlyFans management agency (OFM) from Luxembourg, worldwide. Now accepting new talent.">
-<meta name="twitter:image" content="https://anora.lu/img/og.jpg">
+<meta name="twitter:title" content="ANORA AGENCY · Your potential. Our infrastructure.">
+<meta name="twitter:description" content="Creator management, strategy and proprietary technology. From Luxembourg, worldwide.">
+<meta name="twitter:image" content="https://anora.lu/img/og-v4.jpg">
 <link rel="icon" type="image/svg+xml" href="./favicon.svg">
 <link rel="apple-touch-icon" href="./apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400;0,6..96,500;1,6..96,400&family=Mulish:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="preload" as="image" href="img/hero-tall.webp" media="(max-width: 760px)">
-<link rel="preload" as="image" href="img/hero-wide.webp" media="(min-width: 761px)">
-<link rel="stylesheet" href="ns-motion.css">
-<link rel="stylesheet" href="style.css?v=4">
-<script src="ns-motion.js" defer></script>
-<script src="app.js?v=1" defer></script>
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400;1,6..96,400&family=Geist:wght@400;500;600&family=Geist+Mono:wght@500&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="img/v4-hero-1200.webp" imagesrcset="img/v4-hero-720.webp 720w, img/v4-hero-1200.webp 1200w" imagesizes="(max-width: 760px) 82vw, 40vw">
+<link rel="stylesheet" href="anora.css?v=09c17972">
+<script>document.documentElement.classList.add('js');try{if(sessionStorage.getItem('anora-intro'))document.documentElement.classList.add('no-intro')}catch(e){}</script>
+<script src="anora.js?v=e3a298ce" defer></script>
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"Organization","name":"ANORA AGENCY","url":"https://anora.lu/","slogan":"Where creators become icons.","description":"OnlyFans management agency (OFM)","areaServed":"Worldwide","address":{"@type":"PostalAddress","addressCountry":"LU"},"sameAs":["https://www.instagram.com/anora.lu/","https://www.tiktok.com/@anora.lu","https://x.com/anora_lu","https://t.me/anora_lu","https://t.me/anoralu"]}
+{"@context":"https://schema.org","@type":"Organization","name":"ANORA AGENCY","url":"https://anora.lu/","logo":"https://anora.lu/apple-touch-icon.png","slogan":"Your potential. Our infrastructure.","description":"Independent creator management agency (OnlyFans management) combining strategy, proprietary technology and dedicated support.","email":"hello@anora.lu","areaServed":"Worldwide","address":{"@type":"PostalAddress","addressCountry":"LU"},"parentOrganization":{"@type":"Organization","name":"NS Development SARL-S"},"sameAs":["https://www.instagram.com/anora.lu/","https://www.tiktok.com/@anora.lu","https://x.com/anora_lu","https://t.me/anoralu"]}
 </script>
+<!--
+  anora.lu, version 4 (21/12/2026), d'après le brief « Premium Creator Management & Technology » de Nelson.
+  Source : _src/index.tpl.html, assemblée par _src/construire.py (logo et icônes injectés). Ne pas éditer index.html à la main.
+  La démo du logiciel reprend les vraies rubriques du CRM ANORA (creator-os, lib/nav.ts) avec des données fictives signalées.
+  apply.html (candidature, 10 langues, candidature.php → CRM), 404.html (pages anora.lu/<pseudo>) et links/ sont à part.
+-->
 </head>
 <body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <linearGradient id="g-mono" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#E8508F"/><stop offset="1" stop-color="#2E55D6"/></linearGradient>
+    <linearGradient id="g-area" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2c5cd4" stop-opacity=".18"/><stop offset="1" stop-color="#2c5cd4" stop-opacity="0"/></linearGradient>
+  </defs>
+  <symbol id="a-sym" viewBox="0 0 360 210"><path fill-rule="evenodd" d="M0 210V110C0 45 75 0 180 0C285 0 360 45 360 110V210H252V160C214 148 190 150 168 164C150 176 130 184 108 176V210Z M108 120C130 128 150 120 168 108C190 94 214 92 252 104V100C252 82 222 68 180 68C138 68 108 82 108 106Z"/></symbol>
+  <symbol id="a-mot" viewBox="0 -2 360 32"><path transform="translate(1 0)" d="M19.35685210312076 22.244233378561738H9.042062415196744L7.104477611940299 28.0H0.9877883310719132L10.979647218453188 0.0H17.59023066485753L27.506105834464044 28.0H21.16146540027137ZM17.723202170963365 17.419267299864316 14.227951153324288 6.401628222523744 10.618724559023066 17.419267299864316ZM86.54219810040705 27.316146540027137Q84.22469470827679 28.740841248303933 80.84341926729985 28.740841248303933Q75.2776119402985 28.740841248303933 71.72537313432835 24.884667571234736Q68.02116689280868 21.009497964721845 68.02116689280868 14.284938941655358Q68.02116689280868 7.4843962008141105 71.76336499321573 3.381275440976932Q75.50556309362278 -0.7218453188602432 81.66024423337856 -0.7218453188602432Q86.99810040705563 -0.7218453188602432 90.23690637720489 1.9850746268656714Q93.47571234735413 4.691994572591586 93.9506105834464 8.738127544097694H88.19484396200814Q87.52998643147896 5.869742198100408 84.94654002713703 4.72998643147897Q83.50284938941655 4.103120759837179 81.73622795115332 4.103120759837179Q78.35495251017639 4.103120759837179 76.17991858887382 6.658073270013569Q74.00488466757123 9.213025780189959 74.00488466757123 14.341926729986431Q74.00488466757123 19.508819538670284 76.36037991858888 21.655359565807327Q78.7158751696065 23.80189959294437 81.71723202170963 23.80189959294437Q84.66160108548168 23.80189959294437 86.54219810040705 22.101763907734057Q88.42279511533242 20.401628222523744 88.85970149253731 17.6472184531886H82.3820895522388V12.974219810040706H94.04559023066486V28.0H90.17042062415196L89.58154681139754 24.504748982360923Q87.89090909090908 26.49932157394844 86.54219810040705 27.316146540027137ZM157.431750339213 15.766621438263229H143.8306648575305V22.96607869742198H159.33134328358207V28.0H138.11289009497963V0.0H158.6474898236092V4.957937584803258H143.8306648575305V10.903663500678427H157.431750339213ZM224.8450474898236 28.0H218.99430122116686L207.55875169606512 8.111261872455902V28.0H202.1069199457259V0.0H208.24260515603797L219.3932157394844 19.54681139755767V0.0H224.8450474898236ZM288.36417910447756 25.91044776119403Q285.22985074626865 28.778833107191318 280.3478968792401 28.778833107191318Q274.3071913161465 28.778833107191318 270.8499321573948 24.903663500678427Q267.3926729986431 21.009497964721845 267.3926729986431 14.227951153324288Q267.3926729986431 6.8955223880597 271.3248303934871 2.925373134328357Q274.7440976933514 -0.5318860244233399 280.0249660786974 -0.5318860244233399Q287.0914518317503 -0.5318860244233399 290.3587516960651 4.103120759837179Q292.16336499321574 6.705563093622796 292.29633649932157 9.327001356852104H286.44559023066483Q285.8757123473541 7.313432835820894 284.9829036635007 6.287652645861602Q283.38724559023063 4.464043419267298 280.2529172320217 4.464043419267298Q277.06160108548164 4.464043419267298 275.2189959294436 7.037991858887381Q273.37639077340566 9.611940298507463 273.37639077340566 14.322930800542741Q273.37639077340566 19.03392130257802 275.3234735413839 21.379918588873814Q277.27055630936223 23.725915875169605 280.27191316146536 23.725915875169605Q283.34925373134325 23.725915875169605 284.963907734057 21.712347354138398Q285.85671641791043 20.62957937584803 286.44559023066483 18.4640434192673H292.2393487109905Q291.4795115332428 23.042062415196742 288.36417910447756 25.91044776119403ZM357.62008141112614 0.0 348.2550881953867 17.476255088195387V28.0H342.40434192672996V17.476255088195387L332.7164179104477 0.0H339.6119402985074L345.4246947082768 12.195386702849389L350.9905020352781 0.0Z"/></symbol>
+  <symbol id="a-logo" viewBox="0 0 360 260"><path fill-rule="evenodd" d="M0 210V110C0 45 75 0 180 0C285 0 360 45 360 110V210H252V160C214 148 190 150 168 164C150 176 130 184 108 176V210Z M108 120C130 128 150 120 168 108C190 94 214 92 252 104V100C252 82 222 68 180 68C138 68 108 82 108 106Z"/><path transform="translate(1 232)" d="M19.35685210312076 22.244233378561738H9.042062415196744L7.104477611940299 28.0H0.9877883310719132L10.979647218453188 0.0H17.59023066485753L27.506105834464044 28.0H21.16146540027137ZM17.723202170963365 17.419267299864316 14.227951153324288 6.401628222523744 10.618724559023066 17.419267299864316ZM86.54219810040705 27.316146540027137Q84.22469470827679 28.740841248303933 80.84341926729985 28.740841248303933Q75.2776119402985 28.740841248303933 71.72537313432835 24.884667571234736Q68.02116689280868 21.009497964721845 68.02116689280868 14.284938941655358Q68.02116689280868 7.4843962008141105 71.76336499321573 3.381275440976932Q75.50556309362278 -0.7218453188602432 81.66024423337856 -0.7218453188602432Q86.99810040705563 -0.7218453188602432 90.23690637720489 1.9850746268656714Q93.47571234735413 4.691994572591586 93.9506105834464 8.738127544097694H88.19484396200814Q87.52998643147896 5.869742198100408 84.94654002713703 4.72998643147897Q83.50284938941655 4.103120759837179 81.73622795115332 4.103120759837179Q78.35495251017639 4.103120759837179 76.17991858887382 6.658073270013569Q74.00488466757123 9.213025780189959 74.00488466757123 14.341926729986431Q74.00488466757123 19.508819538670284 76.36037991858888 21.655359565807327Q78.7158751696065 23.80189959294437 81.71723202170963 23.80189959294437Q84.66160108548168 23.80189959294437 86.54219810040705 22.101763907734057Q88.42279511533242 20.401628222523744 88.85970149253731 17.6472184531886H82.3820895522388V12.974219810040706H94.04559023066486V28.0H90.17042062415196L89.58154681139754 24.504748982360923Q87.89090909090908 26.49932157394844 86.54219810040705 27.316146540027137ZM157.431750339213 15.766621438263229H143.8306648575305V22.96607869742198H159.33134328358207V28.0H138.11289009497963V0.0H158.6474898236092V4.957937584803258H143.8306648575305V10.903663500678427H157.431750339213ZM224.8450474898236 28.0H218.99430122116686L207.55875169606512 8.111261872455902V28.0H202.1069199457259V0.0H208.24260515603797L219.3932157394844 19.54681139755767V0.0H224.8450474898236ZM288.36417910447756 25.91044776119403Q285.22985074626865 28.778833107191318 280.3478968792401 28.778833107191318Q274.3071913161465 28.778833107191318 270.8499321573948 24.903663500678427Q267.3926729986431 21.009497964721845 267.3926729986431 14.227951153324288Q267.3926729986431 6.8955223880597 271.3248303934871 2.925373134328357Q274.7440976933514 -0.5318860244233399 280.0249660786974 -0.5318860244233399Q287.0914518317503 -0.5318860244233399 290.3587516960651 4.103120759837179Q292.16336499321574 6.705563093622796 292.29633649932157 9.327001356852104H286.44559023066483Q285.8757123473541 7.313432835820894 284.9829036635007 6.287652645861602Q283.38724559023063 4.464043419267298 280.2529172320217 4.464043419267298Q277.06160108548164 4.464043419267298 275.2189959294436 7.037991858887381Q273.37639077340566 9.611940298507463 273.37639077340566 14.322930800542741Q273.37639077340566 19.03392130257802 275.3234735413839 21.379918588873814Q277.27055630936223 23.725915875169605 280.27191316146536 23.725915875169605Q283.34925373134325 23.725915875169605 284.963907734057 21.712347354138398Q285.85671641791043 20.62957937584803 286.44559023066483 18.4640434192673H292.2393487109905Q291.4795115332428 23.042062415196742 288.36417910447756 25.91044776119403ZM357.62008141112614 0.0 348.2550881953867 17.476255088195387V28.0H342.40434192672996V17.476255088195387L332.7164179104477 0.0H339.6119402985074L345.4246947082768 12.195386702849389L350.9905020352781 0.0Z"/></symbol>
+</svg>
 <a class="skip" href="#main">Skip to content</a>
-<div class="ns-progress" aria-hidden="true"></div>
+<div class="intro" aria-hidden="true"><svg class="sym" viewBox="0 0 360 210"><path d="M0 210V110C0 45 75 0 180 0C285 0 360 45 360 110V210H252V160C214 148 190 150 168 164C150 176 130 184 108 176V210Z M108 120C130 128 150 120 168 108C190 94 214 92 252 104V100C252 82 222 68 180 68C138 68 108 82 108 106Z" fill-rule="evenodd"/></svg></div>
+<div class="progress" aria-hidden="true"></div>
+<div class="cursor" aria-hidden="true"></div>
 
-<header class="nav" data-nav-solid>
-  <a class="nav__brand" href="#top" aria-label="ANORA AGENCY, back to top">
-    <span class="mark">ANORA</span>
+<header class="nav" id="nav">
+  <a class="brand" href="#top" aria-label="ANORA AGENCY, back to top">
+    <svg class="s" viewBox="0 0 360 210" aria-hidden="true"><use href="#a-sym"/></svg>
+    <svg class="m" viewBox="0 -2 360 32" aria-hidden="true"><use href="#a-mot"/></svg>
   </a>
-  <nav class="nav__links" aria-label="Sections">
-    <a class="ns-link" href="#services">Services</a>
-    <a class="ns-link" href="#process">Process</a>
-    <a class="ns-link" href="#discretion">Discretion</a>
+  <nav class="nav__links" aria-label="Main">
+    <a href="#about">About</a>
+    <a href="#approach">Our Approach</a>
+    <a href="#technology">Technology</a>
+    <a href="#opportunities">Opportunities</a>
   </nav>
-  <a class="nav__cta" href="#apply">Apply</a>
+  <div class="nav__right">
+    <a class="btn btn--sm magnetic" href="apply.html">Apply Now</a>
+    <button class="burger" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="menu"><span></span><span></span></button>
+  </div>
 </header>
+
+<div class="menu" id="menu" aria-hidden="true">
+  <ol>
+    <li><a href="#about"><small>01</small>About</a></li>
+    <li><a href="#approach"><small>02</small>Our Approach</a></li>
+    <li><a href="#technology"><small>03</small>Technology</a></li>
+    <li><a href="#opportunities"><small>04</small>Opportunities</a></li>
+    <li><a href="apply.html"><small>05</small>Apply Now</a></li>
+  </ol>
+  <div class="menu__foot">
+    <a href="mailto:hello@anora.lu">hello@anora.lu</a>
+    <a href="https://www.instagram.com/anora.lu/" target="_blank" rel="noopener">Instagram</a>
+    <a href="https://t.me/anoralu" target="_blank" rel="noopener">Telegram</a>
+  </div>
+</div>
 
 <main id="main">
 
-<!-- HERO : plein écran, un seul appel à l'action -->
-<section class="hero" id="top">
-  <picture class="hero__img">
-    <source media="(max-width: 760px)" srcset="img/hero-tall.webp" width="900" height="1465">
-    <img src="img/hero-wide.webp" width="2200" height="939" alt="Three women in sapphire silk gowns on the terrace of a Mediterranean villa at golden hour" fetchpriority="high">
-  </picture>
-  <div class="hero__veil" aria-hidden="true"></div>
-  <div class="hero__inner">
-    <p class="hero__word" aria-hidden="true"><span>A</span><span>N</span><span>O</span><span>R</span><span>A</span></p>
-    <p class="hero__agency"><i></i>OFM Agency<i></i></p>
-    <h1 class="hero__title" data-split>Where creators <em>become icons.</em></h1>
-    <div class="hero__act" data-reveal data-delay="500">
-      <a class="btn btn--gold" href="apply.html">
-        <span>Become a creator</span>
-        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"/></svg>
-      </a>
-      <p class="hero__where"><span>OnlyFans management</span><b class="hw-dot"> · </b><span>Luxembourg <b>·</b> Worldwide</span></p>
+<!-- 01 · HERO : campagne éditoriale, titre monumental révélé au masque -->
+<section class="hero" id="top" aria-labelledby="hero-t">
+  <svg class="hero__mark" viewBox="0 0 360 210" aria-hidden="true"><path d="M0 210V110C0 45 75 0 180 0C285 0 360 45 360 110V210H252V160C214 148 190 150 168 164C150 176 130 184 108 176V210Z M108 120C130 128 150 120 168 108C190 94 214 92 252 104V100C252 82 222 68 180 68C138 68 108 82 108 106Z" fill-rule="evenodd"/></svg>
+  <div class="wrap">
+    <div class="hero__grid">
+      <div class="hero__copy">
+        <p class="eyebrow fade">OnlyFans &amp; creator management · Luxembourg · Worldwide</p>
+        <h1 class="display hero__title" id="hero-t">
+          <span class="ln"><span>Your potential.</span></span>
+          <span class="ln"><span><span class="it">Our</span> infrastructure.</span></span>
+        </h1>
+        <p class="lead hero__sub fade d2">An independent creator management agency combining strategy, technology and dedicated support to build sustainable digital businesses.</p>
+        <div class="hero__cta fade d3">
+          <a class="btn magnetic" href="apply.html">Apply to ANORA <svg class="arr" viewBox="0 0 16 16" aria-hidden="true"><path d="M1 8h13M9 3l5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></a>
+          <a class="btn btn--ghost" href="#ecosystem">Discover our ecosystem</a>
+        </div>
+      </div>
+      <div class="hero__media" aria-hidden="true">
+        <div class="hero__main" data-depth=".08">
+          <img src="img/v4-hero-1200.webp" srcset="img/v4-hero-720.webp 720w, img/v4-hero-1200.webp 1200w" sizes="(max-width: 760px) 82vw, 40vw" alt="" width="1200" height="1600" fetchpriority="high">
+        </div>
+        <div class="hero__inset" data-depth="-.06">
+          <img src="img/v4-portrait-720.webp" alt="" width="720" height="900">
+        </div>
+        <div class="hero__chip" data-depth="-.12">
+          <div class="chip__top"><span>ANORA Platform</span><span class="chip__live">Live</span></div>
+          <div class="chip__row"><span class="av" style="background:#b98a6a">LM</span><b>Lena M.</b><span class="pill pill--ok">Active</span></div>
+          <div class="chip__row"><span class="av" style="background:#6a7fb9">SR</span><b>Sofia R.</b><span class="pill pill--info">Contract sent</span></div>
+          <div class="chip__row"><span class="av" style="background:#9a6ab9">AK</span><b>Ava K.</b><span class="pill pill--warn">Onboarding</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <a class="hero__scroll" href="#about">Scroll <i></i></a>
+</section>
+
+<div class="ribbon" aria-hidden="true" style="--a-mask:url('data:image/svg+xml;utf8,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 360 210%22><path fill-rule=%22evenodd%22 d=%22M0 210V110C0 45 75 0 180 0C285 0 360 45 360 110V210H252V160C214 148 190 150 168 164C150 176 130 184 108 176V210Z M108 120C130 128 150 120 168 108C190 94 214 92 252 104V100C252 82 222 68 180 68C138 68 108 82 108 106Z%22/></svg>')">
+  <div class="ribbon__track">
+    <span>Creator Management</span><span>Business Development</span><span>Content Strategy</span><span>Social Media Growth</span><span>Performance Analytics</span><span>Contract Management</span><span>Proprietary Technology</span>
+    <span>Creator Management</span><span>Business Development</span><span>Content Strategy</span><span>Social Media Growth</span><span>Performance Analytics</span><span>Contract Management</span><span>Proprietary Technology</span>
+  </div>
+</div>
+
+<!-- 02 · PHILOSOPHIE : section calme, trois compositions distinctes -->
+<section class="sec philo" id="about" aria-labelledby="philo-t">
+  <div class="wrap">
+    <div class="sec__head reveal">
+      <p class="eyebrow fade">01 · Philosophy</p>
+      <h2 class="h2" id="philo-t"><span class="ln"><span>More than</span></span><span class="ln"><span class="it">management.</span></span></h2>
+      <p class="lead fade d2">We build structured environments where talent, strategy and technology work together.</p>
+    </div>
+    <div class="pillars">
+      <article class="pillar pillar--people reveal">
+        <span class="pillar__n" aria-hidden="true">01</span>
+        <figure><img src="img/v4-chair-900.webp" alt="A creator at ease in a bright, minimal apartment" loading="lazy" width="900" height="1125"></figure>
+        <div class="pillar__body fade">
+          <h3>PEOPLE</h3>
+          <p>Human, personal and professional support. One team that knows your work, your goals and your limits, and answers when you need it.</p>
+        </div>
+      </article>
+      <article class="pillar pillar--strategy reveal">
+        <span class="pillar__n" aria-hidden="true">02</span>
+        <div class="plan" aria-hidden="true">
+          <svg viewBox="0 0 400 250" preserveAspectRatio="none">
+            <path class="curve" pathLength="1" d="M0 220 C60 215 90 200 130 170 S210 140 250 100 S330 40 400 22"/>
+            <circle class="dot" cx="130" cy="170" r="5"/><circle class="dot" cx="250" cy="100" r="5"/><circle class="dot" cx="400" cy="22" r="5"/>
+            <text class="lbl" x="138" y="190">POSITIONING</text><text class="lbl" x="258" y="120">PLAN</text><text class="lbl" x="318" y="48">GROWTH</text>
+          </svg>
+        </div>
+        <div class="pillar__body fade">
+          <h3>STRATEGY</h3>
+          <p>A structured approach to development, positioning and growth. Every account has a plan, every plan has milestones, every milestone is followed.</p>
+        </div>
+      </article>
+      <article class="pillar pillar--tech reveal">
+        <span class="pillar__n" aria-hidden="true">03</span>
+        <div class="mini-ui" aria-hidden="true">
+          <div class="mini-ui__bar"><i></i><i></i><i></i></div>
+          <div class="mini-ui__k"><div><small>Creators</small><b>12</b></div><div><small>Posts today</small><b>48</b></div><div><small>Tasks</small><b>9</b></div></div>
+          <div class="mini-ui__bars"><i style="height:34%;transition-delay:0.00s"></i><i style="height:46%;transition-delay:0.06s"></i><i style="height:40%;transition-delay:0.12s"></i><i style="height:58%;transition-delay:0.18s"></i><i style="height:52%;transition-delay:0.24s"></i><i style="height:66%;transition-delay:0.30s"></i><i style="height:61%;transition-delay:0.36s"></i><i style="height:74%;transition-delay:0.42s"></i><i style="height:70%;transition-delay:0.48s"></i><i style="height:86%;transition-delay:0.54s"></i><i style="height:80%;transition-delay:0.60s"></i><i style="height:94%;transition-delay:0.66s"></i></div>
+        </div>
+        <div class="pillar__body fade">
+          <h3>TECHNOLOGY</h3>
+          <p>A proprietary infrastructure built to centralise, follow and optimise every operation, from the first application to the daily numbers.</p>
+          <p class="small" style="margin-top:14px">Figures shown are illustrative.</p>
+        </div>
+      </article>
     </div>
   </div>
 </section>
 
-<!-- DÉCLARATION -->
-<section class="statement" id="statement">
-  <p class="statement__kicker" data-reveal>OnlyFans management, done quietly and done well</p>
-  <h2 class="statement__title" data-split>Your content. <em>Our expertise.</em></h2>
-  <p class="statement__lede" data-reveal data-delay="200">You create. We run everything around your OnlyFans: the plan, the traffic, the fan messaging and the day-to-day running of your page, so your time goes where it matters.</p>
-  <p class="statement__trio" data-reveal data-delay="300"><span>OnlyFans</span><b>·</b><span>Strategy</span><b>·</b><span>Growth</span><b>·</b><span>Management</span></p>
-</section>
-
-<!-- SERVICES -->
-<section class="services" id="services" aria-labelledby="services-t">
-  <div class="services__head">
-    <h2 id="services-t" class="h2" data-reveal>Full OnlyFans management. <em>One team.</em></h2>
-    <p class="services__lede" data-reveal data-delay="120">What an OFM agency does for you, in three disciplines.</p>
-  </div>
-  <div class="services__grid" data-stagger="140">
-    <article class="svc ns-lift">
-      <span class="svc__num" aria-hidden="true">I</span>
-      <h3>Strategy</h3>
-      <p>Your OnlyFans positioning, prices and content calendar, built around who you are and how much you want to share.</p>
-      <ul>
-        <li>Persona and page set-up</li>
-        <li>Subscription, PPV and bundle pricing</li>
-        <li>Monthly content plan</li>
-      </ul>
-    </article>
-    <article class="svc ns-lift">
-      <span class="svc__num" aria-hidden="true">II</span>
-      <h3>Growth</h3>
-      <p>Sending the right fans to your OnlyFans from the platforms where people discover creators.</p>
-      <ul>
-        <li>Traffic from Instagram, TikTok, X and Telegram</li>
-        <li>Short-form video direction</li>
-        <li>Promotion and collaborations</li>
-      </ul>
-    </article>
-    <article class="svc ns-lift">
-      <span class="svc__num" aria-hidden="true">III</span>
-      <h3>Management</h3>
-      <p>The daily running of your OnlyFans account, handled with care, so you can stay focused on creating.</p>
-      <ul>
-        <li>OnlyFans chatting and fan relations</li>
-        <li>Mass messages, PPV and posting schedule</li>
-        <li>Regular performance reviews</li>
-      </ul>
-    </article>
+<!-- 03 · ÉCOSYSTÈME : index interactif, la composition change au survol / au clic -->
+<section class="sec eco" id="ecosystem" aria-labelledby="eco-t">
+  <div class="wrap">
+    <div class="sec__head reveal">
+      <p class="eyebrow fade">02 · Our ecosystem</p>
+      <h2 class="h2" id="eco-t"><span class="ln"><span>Every detail.</span></span><span class="ln"><span class="it">One ecosystem.</span></span></h2>
+      <p class="lead fade d2">Behind every collaboration sits a real organisation: eight areas, one team, one system.</p>
+    </div>
+    <div class="eco__grid">
+      <ol class="eco__list" id="eco-list">
+        <li class="eco__item is-active" data-i="0"><button class="eco__btn" type="button" aria-expanded="true" aria-controls="eco-d0"><span class="n">01</span><span class="t">Creator Development</span><span class="pl" aria-hidden="true"></span></button><div class="eco__desc" id="eco-d0"><div><p>A long-term plan for each creator: who she is, where she wants to go, and the steps to get there.</p><div class="eco__media-m"><img src="img/v4-studio-720.webp" alt="A creator working on her plan in a bright studio" loading="lazy" width="720" height="900"></div></div></div></li>
+        <li class="eco__item" data-i="1"><button class="eco__btn" type="button" aria-expanded="false" aria-controls="eco-d1"><span class="n">02</span><span class="t">Content Strategy</span><span class="pl" aria-hidden="true"></span></button><div class="eco__desc" id="eco-d1"><div><p>Clear content requests, step by step, with a personal space where creators upload their originals securely.</p></div></div></li>
+        <li class="eco__item" data-i="2"><button class="eco__btn" type="button" aria-expanded="false" aria-controls="eco-d2"><span class="n">03</span><span class="t">Social Media Management</span><span class="pl" aria-hidden="true"></span></button><div class="eco__desc" id="eco-d2"><div><p>Instagram, TikTok, X, Telegram and Snapchat accounts, planned in one calendar and published on time.</p><div class="eco__media-m"><img src="img/v4-chair-720.webp" alt="A creator relaxing at home" loading="lazy" width="720" height="900"></div></div></div></li>
+        <li class="eco__item" data-i="3"><button class="eco__btn" type="button" aria-expanded="false" aria-controls="eco-d3"><span class="n">04</span><span class="t">Growth & Acquisition</span><span class="pl" aria-hidden="true"></span></button><div class="eco__desc" id="eco-d3"><div><p>Audience goals per account, traffic to a personal link page, and a weekly view of what actually works.</p></div></div></li>
+        <li class="eco__item" data-i="4"><button class="eco__btn" type="button" aria-expanded="false" aria-controls="eco-d4"><span class="n">05</span><span class="t">Performance Monitoring</span><span class="pl" aria-hidden="true"></span></button><div class="eco__desc" id="eco-d4"><div><p>Revenue, subscribers and chat results followed every day, with reports that show the trend, not just the total.</p></div></div></li>
+        <li class="eco__item" data-i="5"><button class="eco__btn" type="button" aria-expanded="false" aria-controls="eco-d5"><span class="n">06</span><span class="t">Business Operations</span><span class="pl" aria-hidden="true"></span></button><div class="eco__desc" id="eco-d5"><div><p>Tasks, appointments, reminders and automations, so nothing depends on memory or a lost message.</p><div class="eco__media-m"><img src="img/v4-stairs-720.webp" alt="A calm minimal architectural space" loading="lazy" width="720" height="900"></div></div></div></li>
+        <li class="eco__item" data-i="6"><button class="eco__btn" type="button" aria-expanded="false" aria-controls="eco-d6"><span class="n">07</span><span class="t">Contract Management</span><span class="pl" aria-hidden="true"></span></button><div class="eco__desc" id="eco-d6"><div><p>Contracts prepared, validated and signed electronically, with every step recorded.</p></div></div></li>
+        <li class="eco__item" data-i="7"><button class="eco__btn" type="button" aria-expanded="false" aria-controls="eco-d7"><span class="n">08</span><span class="t">Dedicated Support</span><span class="pl" aria-hidden="true"></span></button><div class="eco__desc" id="eco-d7"><div><p>A real person who knows your account, on Telegram or by email, and a team behind them.</p><div class="eco__media-m"><img src="img/v4-portrait-720.webp" alt="Portrait of a creator" loading="lazy" width="720" height="900"></div></div></div></li>
+      </ol>
+      <div class="eco__stage" aria-hidden="true">
+        <div class="eco__frame is-active" data-i="0"><img src="img/v4-studio-900.webp" alt="" loading="lazy" width="900" height="1125"><div class="eco__cap"><span>Creator Development</span><span>01 / 08</span></div></div>
+        <div class="eco__frame" data-i="1"><div class="eco__ui"><div class="card"><h4><span>Content requests</span><span class="demo-tag">Demo</span></h4><div class="row"><span class="av" style="background:#b98a6a">LM</span><b>Lena M.</b><span class="pill pill--ok">4 / 4 received</span></div><div class="row"><span class="av" style="background:#6a7fb9">SR</span><b>Sofia R.</b><span class="pill pill--info">2 / 5 received</span></div><div class="row"><span class="av" style="background:#9a6ab9">AK</span><b>Ava K.</b><span class="pill pill--warn">Due today</span></div></div></div><div class="eco__cap"><span>Content Strategy</span><span>02 / 08</span></div></div>
+        <div class="eco__frame" data-i="2"><img src="img/v4-chair-900.webp" alt="" loading="lazy" width="900" height="1125"><div class="eco__cap"><span>Social Media Management</span><span>03 / 08</span></div></div>
+        <div class="eco__frame" data-i="3"><div class="eco__ui"><div class="card"><h4><span>Audience goals</span><span class="demo-tag">Demo</span></h4><div class="row"><b>Instagram</b><small>8.4k / 12k</small><span class="pill pill--info">70%</span></div><div class="row"><b>TikTok</b><small>21k / 25k</small><span class="pill pill--ok">84%</span></div><div class="row"><b>X</b><small>3.1k / 6k</small><span class="pill pill--warn">52%</span></div></div></div><div class="eco__cap"><span>Growth & Acquisition</span><span>04 / 08</span></div></div>
+        <div class="eco__frame" data-i="4"><div class="eco__ui"><div class="card"><h4><span>Last 30 days</span><span class="demo-tag">Demo</span></h4><div class="row"><b>Revenue</b><small>vs. previous period</small><span class="pill pill--ok">+18%</span></div><div class="row"><b>New subscribers</b><small>vs. previous period</small><span class="pill pill--ok">+11%</span></div><div class="row"><b>Messages answered</b><small>under 10 minutes</small><span class="pill pill--info">94%</span></div></div></div><div class="eco__cap"><span>Performance Monitoring</span><span>05 / 08</span></div></div>
+        <div class="eco__frame" data-i="5"><img src="img/v4-stairs-900.webp" alt="" loading="lazy" width="900" height="1125"><div class="eco__cap"><span>Business Operations</span><span>06 / 08</span></div></div>
+        <div class="eco__frame" data-i="6"><div class="eco__ui"><div class="card"><h4><span>Management contract</span><span class="demo-tag">Demo</span></h4><div class="row"><span class="chk on"></span><b>Age and identity verified</b><small>Day 1</small></div><div class="row"><span class="chk on"></span><b>Validated internally</b><small>Day 2</small></div><div class="row"><span class="chk on"></span><b>Signed electronically</b><span class="pill pill--ok">Signed</span></div></div></div><div class="eco__cap"><span>Contract Management</span><span>07 / 08</span></div></div>
+        <div class="eco__frame" data-i="7"><img src="img/v4-portrait-900.webp" alt="" loading="lazy" width="900" height="1125"><div class="eco__cap"><span>Dedicated Support</span><span>08 / 08</span></div></div>
+      </div>
+    </div>
   </div>
 </section>
 
-<!-- COUVERTURES : l'effet spectaculaire de la page -->
-<section class="covers" id="covers" aria-labelledby="covers-t">
-  <div class="covers__text">
-    <h2 id="covers-t" class="h2 h2--light" data-reveal>Every creator <em>deserves a cover.</em></h2>
-    <p data-reveal data-delay="150">Editorial standards, from the first post to the last story. Your page should look like it belongs on a newsstand, not in a feed.</p>
+<!-- 04 · CONVERGENCE : tout converge vers la plateforme (animation liée au défilement) -->
+<section class="conv" id="technology" aria-labelledby="conv-t">
+  <div class="conv__pin">
+    <div class="conv__intro">
+      <p class="eyebrow eyebrow--plain">03 · Technology</p>
+      <h2 class="h3" id="conv-t">Six moving parts. <span class="it">One place where they meet.</span></h2>
+    </div>
+    <div class="conv__field">
+      <svg class="conv__lines" aria-hidden="true"></svg>
+      <div class="conv__node" data-x="-.42" data-y="-.34"><i>01</i>Creators</div>
+      <div class="conv__node" data-x=".40" data-y="-.38"><i>02</i>Content</div>
+      <div class="conv__node" data-x="-.47" data-y=".06"><i>03</i>Analytics</div>
+      <div class="conv__node" data-x=".46" data-y=".04"><i>04</i>Contracts</div>
+      <div class="conv__node" data-x="-.34" data-y=".42"><i>05</i>Operations</div>
+      <div class="conv__node" data-x=".33" data-y=".44"><i>06</i>Growth</div>
+      <div class="conv__core"><div><svg viewBox="0 0 360 210" aria-hidden="true"><use href="#a-sym"/></svg><b>ANORA<br>Management<br>Platform</b></div></div>
+    </div>
+    <p class="conv__out">Centralised. <span class="it">Followed. Improved.</span></p>
   </div>
-  <div class="deck" data-deck>
-    <figure class="deck__card"><img src="img/cover-yacht.webp" width="720" height="963" loading="lazy" alt="ANORA cover: a woman in a sapphire dress on a yacht deck"></figure>
-    <figure class="deck__card"><img src="img/cover-bath.webp" width="720" height="960" loading="lazy" alt="ANORA cover: a woman in a marble bath full of foam"></figure>
-    <figure class="deck__card"><img src="img/cover-pool.webp" width="720" height="963" loading="lazy" alt="ANORA cover: a woman in a sapphire gown by a villa pool"></figure>
-    <figure class="deck__card"><img src="img/cover-selfie.webp" width="720" height="963" loading="lazy" alt="ANORA cover: a woman in a blue bikini taking a selfie by the pool"></figure>
-    <figure class="deck__card"><img src="img/cover-champagne.webp" width="720" height="960" loading="lazy" alt="ANORA cover: a woman with a glass of champagne in a foam bath"></figure>
-  </div>
-  <p class="covers__note">Imagery on this site is AI-generated, for illustration.</p>
 </section>
 
-<!-- PROCESS -->
-<section class="process" id="process" aria-labelledby="process-t">
-  <figure class="process__img" aria-hidden="true">
-    <img src="img/yacht.webp" width="2000" height="854" loading="lazy" alt="" data-parallax="0.12">
-  </figure>
-  <div class="process__body">
-    <h2 id="process-t" class="h2" data-reveal>From first message <em>to first cover.</em></h2>
-    <ol class="steps" data-stagger="120">
-      <li><span class="steps__n">01</span><div><h3>Apply</h3><p>Fill in the short application, or simply send “JOIN” by direct message on Instagram or Telegram.</p></div></li>
-      <li><span class="steps__n">02</span><div><h3>A private conversation</h3><p>We get back to you to understand where you are, what you want and what you are comfortable with.</p></div></li>
-      <li><span class="steps__n">03</span><div><h3>Your OnlyFans plan</h3><p>Strategy, growth and management for your page, shaped around your goals and your limits.</p></div></li>
-      <li><span class="steps__n">04</span><div><h3>We grow together</h3><p>We run the work, you keep creating, and we review the results with you as we go.</p></div></li>
+<!-- 05 · PIÈCE MAÎTRESSE : la plateforme, scène collante puis démo interactive -->
+<section class="platform" id="platform" aria-labelledby="plat-t">
+  <div class="wrap platform__intro reveal">
+    <p class="eyebrow fade">04 · ANORA Management Platform</p>
+    <h2 class="display platform__title" id="plat-t" style="margin-top:28px">
+      <span class="ln"><span>The intelligence</span></span>
+      <span class="ln"><span><em>behind</em> the operation.</span></span>
+    </h2>
+    <div class="platform__sub">
+      <p class="lead fade d2">One platform. Complete visibility. Smarter management. Applications, contracts, content, publishing, messages, link pages and numbers live in one system, built by us and used every day by our team.</p>
+      <p class="meta fade d3">Proprietary technology<br>Developed for our ecosystem<br>In daily use by our team</p>
+    </div>
+  </div>
+
+  <div class="stage" id="stage">
+    <div class="stage__pin">
+      <div class="stage__story" aria-live="polite">
+        <div class="beat is-on" data-mod="today"><span class="n">01 / 05 · Overview</span><h3>Everything that needs you, first.</h3><p>The day opens on actions, not on dashboards full of zeros.</p></div>
+        <div class="beat" data-mod="creators"><span class="n">02 / 05 · Creators</span><h3>One complete file per creator.</h3><p>From the application to an active account, every step is visible.</p></div>
+        <div class="beat" data-mod="contracts"><span class="n">03 / 05 · Contracts</span><h3>Every contract, traceable.</h3><p>Prepared, validated, signed electronically, stored with its evidence.</p></div>
+        <div class="beat" data-mod="publishing"><span class="n">04 / 05 · Publishing</span><h3>Every post, on schedule.</h3><p>One calendar for every account and every platform.</p></div>
+        <div class="beat" data-mod="numbers"><span class="n">05 / 05 · Performance</span><h3>Every number, as it happens.</h3><p>Revenue, audience and chat results, followed daily.</p></div>
+        <div class="stage__steps" aria-hidden="true"><i><b></b></i><i><b></b></i><i><b></b></i><i><b></b></i><i><b></b></i></div>
+      </div>
+      <div class="stage__device">
+        <button class="demo-close" type="button" id="demo-close">Close demo ✕</button>
+        <div class="device" id="device">
+          <div class="app" role="region" aria-label="Interactive demo of the ANORA platform, fictional data">
+            <div class="app__chrome">
+              <div class="app__dots" aria-hidden="true"><i></i><i></i><i></i></div>
+              <div class="app__url"><svg viewBox="0 0 10 12" aria-hidden="true"><path d="M2 5V3.5a3 3 0 0 1 6 0V5h1v7H1V5Zm1.5 0h3V3.5a1.5 1.5 0 0 0-3 0Z" fill="currentColor"/></svg>ANORA Platform</div>
+              <span class="app__demo">Demo · fictional data</span>
+            </div>
+            <div class="app__body">
+              <nav class="app__side" aria-label="Platform modules">
+                <div class="app__logo"><span><svg viewBox="0 0 360 210"><use href="#a-sym"/></svg></span><b>ANORA</b></div>
+                <button class="app__nav is-on" type="button" data-mod="today"><svg viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="3"/><path d="M8 1v1.5M8 13.5V15M1 8h1.5M13.5 8H15M3 3l1 1M12 12l1 1M3 13l1-1M12 4l1-1"/></svg><span>Today</span><span class="bd">3</span></button>
+                <button class="app__nav" type="button" data-mod="creators"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2 12h12M2.5 5l3 3L8 3l2.5 5 3-3-1 7h-9z"/></svg><span>Creators</span></button>
+                <button class="app__nav" type="button" data-mod="contracts"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M4 1.5h5l3 3v10H4z"/><path d="M9 1.5v3h3M6 8h4M6 11h4"/></svg><span>Contracts</span><span class="bd">1</span></button>
+                <button class="app__nav" type="button" data-mod="content"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 2 1.5 5.5 8 9l6.5-3.5zM1.5 8.5 8 12l6.5-3.5M1.5 11.5 8 15l6.5-3.5"/></svg><span>Content</span><span class="bd">2</span></button>
+                <button class="app__nav" type="button" data-mod="publishing"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M14.5 1.5 7 9M14.5 1.5 10 14.5 7 9 1.5 6z"/></svg><span>Publishing</span></button>
+                <button class="app__nav" type="button" data-mod="messages"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2 3h12v8H6l-3 3v-3H2z"/></svg><span>Messages</span></button>
+                <button class="app__nav" type="button" data-mod="links"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M6.5 9.5a3 3 0 0 0 4.2 0l2.3-2.3a3 3 0 0 0-4.2-4.2l-1 1M9.5 6.5a3 3 0 0 0-4.2 0L3 8.8a3 3 0 0 0 4.2 4.2l1-1"/></svg><span>Link pages</span></button>
+                <button class="app__nav" type="button" data-mod="numbers"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2 13V9M6 13V5M10 13V7M14 13V2"/></svg><span>Performance</span></button>
+                <div class="app__sep"></div>
+                <button class="app__nav" type="button" data-mod="agency"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 15V2h7v13M10 6h3v9M5 5h2M5 8h2M5 11h2M1.5 15h13"/></svg><span>Operations</span><span class="bd">2</span></button>
+                <button class="app__nav" type="button" data-mod="settings"><svg viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="2.2"/><path d="M8 1.5v2M8 12.5v2M1.5 8h2M12.5 8h2M3.4 3.4l1.4 1.4M11.2 11.2l1.4 1.4M3.4 12.6l1.4-1.4M11.2 4.8l1.4-1.4"/></svg><span>Security</span></button>
+              </nav>
+              <div class="app__main">
+                <div class="screen is-on" data-mod="today" data-cap="Today opens on what needs doing now: applications to review, contracts awaiting signature, content due, accounts to reconnect. Nothing at zero clutters the screen."><div class="s-head"><div><h4>Good morning</h4><p>Sunday · what needs you today</p></div><div style="display:flex;gap:6px"><span class="s-btn">New task</span></div></div><div class="actions"><span class="act"><b>3</b>Applications to review</span><span class="act w"><b>2</b>Content due today</span><span class="act"><b>1</b>Contract awaiting signature</span><span class="act r"><b>1</b>Account to reconnect</span></div><div class="grid2"><div class="card"><h5>Today’s queue <small>9 items</small></h5><div class="list"><div class="li"><span class="chk on"></span><div class="grow"><b>Review application ANR-0014</b><small>Recruitment · 09:10</small></div><span class="pill pill--ok">Done</span></div><div class="li"><span class="chk"></span><div class="grow"><b>First call with Ava K.</b><small>Appointment · 11:30</small></div><span class="pill pill--info">Call</span></div><div class="li"><span class="chk"></span><div class="grow"><b>Send content request to Sofia R.</b><small>Content · today</small></div><span class="pill pill--warn">Due</span></div><div class="li"><span class="chk"></span><div class="grow"><b>Reconnect TikTok account</b><small>Publishing · failed post at 08:00</small></div><span class="pill" style="background:#fcecea;color:#c22f28">Blocked</span></div><div class="li"><span class="chk"></span><div class="grow"><b>Weekly report for Lena M.</b><small>Numbers · Friday</small></div><span class="pill pill--n">Later</span></div></div></div><div class="card"><h5>Publishing today <small>48 posts</small></h5><div class="list"><div class="li"><div class="grow"><b>Published</b><div class="bar"><i style="width:62%"></i></div></div><small>30</small></div><div class="li"><div class="grow"><b>Scheduled</b><div class="bar"><i style="width:35%;background:#8fa9ec"></i></div></div><small>17</small></div><div class="li"><div class="grow"><b>Failed</b><div class="bar"><i style="width:3%;background:#c22f28"></i></div></div><small>1</small></div></div></div></div></div>
+                <div class="screen" data-mod="creators" data-cap="Every creator has one complete file: status, networks, content, contract, documents and history. The pipeline follows her from the application to an active account."><div class="s-head"><div><h4>Creators</h4><p>All files · 12 creators</p></div><div style="display:flex;gap:6px"><span class="s-btn s-btn--2">Export</span><span class="s-btn">New creator</span></div></div><div class="s-tabs"><span class="on">All</span><span>Recruitment</span><span>Applications</span><span>Questionnaires</span><span>Contracts</span><span>Onboarding</span><span>Documents</span></div><div class="card" style="padding:6px 8px"><table class="tbl"><thead><tr><th>Creator</th><th>Status</th><th class="hide-m">Next action</th><th class="hide-m">Link page</th></tr></thead><tbody><tr class="sel"><td><span class="who"><span class="av" style="background:#b98a6a">LM</span> Lena M.</span></td><td><span class="pill pill--ok">Active</span></td><td class="hide-m">Weekly report · Fri</td><td class="hide-m">anora.lu/lena</td></tr><tr><td><span class="who"><span class="av" style="background:#6a7fb9">SR</span> Sofia R.</span></td><td><span class="pill pill--info">Contract sent</span></td><td class="hide-m">Awaiting signature</td><td class="hide-m">Draft</td></tr><tr><td><span class="who"><span class="av" style="background:#9a6ab9">AK</span> Ava K.</span></td><td><span class="pill pill--info">Onboarding</span></td><td class="hide-m">First content request</td><td class="hide-m">anora.lu/ava</td></tr><tr><td><span class="who"><span class="av" style="background:#6aa59a">IB</span> Inès B.</span></td><td><span class="pill pill--warn">Documents pending</span></td><td class="hide-m">ID photo</td><td class="hide-m">None</td></tr><tr><td><span class="who"><span class="av" style="background:#b96a7f">CD</span> Chloé D.</span></td><td><span class="pill pill--info">In discussion</span></td><td class="hide-m">Second call · Tue</td><td class="hide-m">None</td></tr><tr><td><span class="who"><span class="av" style="background:#8a8a6a">MV</span> Maya V.</span></td><td><span class="pill pill--n">Application received</span></td><td class="hide-m">Review answers</td><td class="hide-m">None</td></tr></tbody></table></div></div>
+                <div class="screen" data-mod="contracts" data-cap="Contracts are prepared from templates, validated internally, sent for electronic signature and stored with their audit trail. Sensitive steps wait for the owner’s approval."><div class="s-head"><div><h4>Contracts</h4><p>Management contracts and documents</p></div><div style="display:flex;gap:6px"><span class="s-btn">Prepare a contract</span></div></div><div class="grid2"><div class="card"><h5>Contract pipeline <small>this month</small></h5><div class="list"><div class="li"><span class="av" style="background:#6a7fb9">SR</span><div class="grow"><b>Sofia R.</b><small>Management contract · FR</small></div><span class="pill pill--info">Sent</span></div><div class="li"><span class="av" style="background:#9a6ab9">AK</span><div class="grow"><b>Ava K.</b><small>Management contract · EN</small></div><span class="pill pill--ok">Signed</span></div><div class="li"><span class="av" style="background:#b96a7f">CD</span><div class="grow"><b>Chloé D.</b><small>Management contract · FR</small></div><span class="pill pill--warn">To validate</span></div><div class="li"><span class="av" style="background:#6aa59a">IB</span><div class="grow"><b>Inès B.</b><small>Waiting for age check</small></div><span class="pill pill--n">Draft</span></div></div></div><div class="card"><h5>Ava K. · audit trail</h5><div class="timeline"><div class="tl ok">Identity and age verified<small>Mon 09:12</small></div><div class="tl ok">Contract prepared from template<small>Mon 09:20</small></div><div class="tl ok">Validated internally<small>Mon 14:05</small></div><div class="tl ok">Sent for electronic signature<small>Mon 14:06</small></div><div class="tl ok">Signed · PDF and evidence stored<small>Tue 10:41</small></div></div></div></div></div>
+                <div class="screen" data-mod="content" data-cap="Content requests are sent step by step. Each creator uploads her originals into a private, encrypted personal space; the line ticks itself when the file arrives."><div class="s-head"><div><h4>Content</h4><p>Requests and files</p></div><div style="display:flex;gap:6px"><span class="s-btn">Create a request</span></div></div><div class="s-tabs"><span class="on">Requests</span><span>Daily work</span><span>Media</span><span>Captions and languages</span></div><div class="grid2"><div class="card"><h5>Sofia R. · week 52 <small>2 of 5 received</small></h5><div class="steps" style="margin-bottom:12px"><span class="ok">TikTok</span><span class="ok">All audiences</span><span class="now">Platform</span><span>Series</span></div><div class="list"><div class="li"><span class="chk on"></span><div class="grow"><b>3 vertical videos · outdoor</b><small>Received · 1.2 GB</small></div></div><div class="li"><span class="chk on"></span><div class="grow"><b>Photo set · studio</b><small>Received · 24 files</small></div></div><div class="li"><span class="chk"></span><div class="grow"><b>Behind the scenes</b><small>Uploading · 64%%</small><div class="bar" style="margin-top:6px"><i style="width:64%%"></i></div></div></div></div></div><div class="card"><h5>Variations studio</h5><p style="margin:0 0 10px;color:#6e6e76;font-size:12px">One file, several formats and hooks, ready for each platform.</p><div class="tiles"><div class="tile"><b>9:16</b><small>Reels, TikTok</small></div><div class="tile"><b>4:5</b><small>Feed</small></div><div class="tile"><b>1:1</b><small>Square</small></div></div></div></div></div>
+                <div class="screen" data-mod="publishing" data-cap="One calendar for every account: Instagram, TikTok, X, Telegram and Snapchat. The send queue shows what went out, what is scheduled and what failed."><div class="s-head"><div><h4>Publishing</h4><p>Calendar · week 52</p></div><div style="display:flex;gap:6px"><span class="s-btn s-btn--2">Send queue</span><span class="s-btn">Schedule</span></div></div><div class="card"><div class="cal"><span></span><span class="h">Mon</span><span class="h">Tue</span><span class="h">Wed</span><span class="h">Thu</span><span class="h">Fri</span><span class="h">Sat</span><span class="h">Sun</span><span class="t">09:00</span><div class="c"><span class="ev ig">Lena · Reel</span></div><div class="c"><span class="ev tt">Ava · TikTok</span></div><div class="c"><span class="ev ig">Sofia · Post</span><span class="ev x">Lena · X</span></div><div class="c"></div><div class="c"><span class="ev tt">Lena · TikTok</span></div><div class="c"><span class="ev tg">Ava · Channel</span></div><div class="c"><span class="ev ig">Lena · Story</span></div><span class="t">13:00</span><div class="c"><span class="ev x">Sofia · X</span></div><div class="c"><span class="ev ig">Lena · Post</span></div><div class="c"><span class="ev sc">Ava · Spotlight</span></div><div class="c"><span class="ev tt">Sofia · TikTok</span></div><div class="c"></div><div class="c"><span class="ev ig">Ava · Reel</span></div><div class="c"><span class="ev fail">Failed · reconnect</span></div><span class="t">19:00</span><div class="c"><span class="ev tt">Lena · TikTok</span></div><div class="c"><span class="ev tg">Lena · Channel</span></div><div class="c"></div><div class="c"><span class="ev ig">Ava · Story</span></div><div class="c"><span class="ev x">Ava · X</span></div><div class="c"><span class="ev tt">Sofia · TikTok</span></div><div class="c"><span class="ev ig">Sofia · Reel</span></div></div></div></div>
+                <div class="screen" data-mod="messages" data-cap="Fan messages, conversations with creators on Telegram and WhatsApp, and the list of who to follow up with today, in one inbox."><div class="s-head"><div><h4>Messages</h4><p>Fans · creators · follow-ups</p></div><div style="display:flex;gap:6px"></div></div><div class="s-tabs"><span class="on">Fans</span><span>Creators</span><span>Follow-ups</span></div><div class="grid2"><div class="card"><h5>Conversations</h5><div class="list"><div class="li"><span class="av" style="background:#b98a6a">LM</span><div class="grow"><b>Lena M.</b><small>Telegram · “Uploaded the new set”</small></div><small>2m</small></div><div class="li"><span class="av" style="background:#9a6ab9">AK</span><div class="grow"><b>Ava K.</b><small>Telegram · “Can we move the call?”</small></div><small>18m</small></div><div class="li"><span class="av" style="background:#b96a7f">CD</span><div class="grow"><b>Chloé D.</b><small>WhatsApp · “I read the contract”</small></div><small>1h</small></div></div></div><div class="card"><h5>Ava K. <small>Telegram</small></h5><div class="msg"><p>Hi! Can we move the call to 14:00?</p></div><div class="msg me"><p>Of course, 14:00 it is. I updated the appointment.</p></div><div class="msg"><p>Perfect, thank you 🙏</p></div></div></div></div>
+                <div class="screen" data-mod="links" data-cap="Every creator gets her own link page on anora.lu/name, designed by us and edited in the platform, with the clicks counted behind it."><div class="s-head"><div><h4>Link pages</h4><p>Pages on anora.lu/name</p></div><div style="display:flex;gap:6px"><span class="s-btn">Create a page</span></div></div><div class="grid2"><div class="card"><h5>Clicks · last 7 days <small>all pages</small></h5><div class="chart"><svg viewBox="0 0 400 150" preserveAspectRatio="none"><path class="area" d="M0 120 C40 112 70 116 100 100 S160 84 200 80 S270 52 300 56 S360 30 400 20 V150 H0Z"/><path class="ln2" pathLength="1" d="M0 120 C40 112 70 116 100 100 S160 84 200 80 S270 52 300 56 S360 30 400 20"/></svg></div><div class="list" style="margin-top:8px"><div class="li"><div class="grow"><b>anora.lu/lena</b><small>Published</small></div><span class="pill pill--ok">Live</span></div><div class="li"><div class="grow"><b>anora.lu/ava</b><small>Published</small></div><span class="pill pill--ok">Live</span></div><div class="li"><div class="grow"><b>anora.lu/sofia</b><small>Draft · no button yet</small></div><span class="pill pill--n">Draft</span></div></div></div><div class="card hide-m" style="display:grid;place-items:center"><div class="phone"><div class="phone__in"><div class="ph"></div><b>Lena</b><small>anora.lu/lena</small><a>Instagram</a><a>TikTok</a><a>Exclusive page</a></div></div></div></div></div>
+                <div class="screen" data-mod="numbers" data-cap="Revenue synchronised every hour, chat team results, audience goals and reports. The trend matters more than the total."><div class="s-head"><div><h4>Numbers</h4><p>Overview · last 30 days</p></div><div style="display:flex;gap:6px"><span class="s-btn s-btn--2">Export</span><span class="s-btn">Report</span></div></div><div class="grid4"><div class="card kpi"><small>Revenue</small><b>€ 48,210</b><em>+18%</em></div><div class="card kpi"><small>New subscribers</small><b>1,284</b><em>+11%</em></div><div class="card kpi"><small>Messages answered</small><b>94%</b><em>+3 pts</em></div><div class="card kpi"><small>Audience goal</small><b>72%</b><em>on track</em></div></div><div class="grid2"><div class="card"><h5>Revenue <small>daily</small></h5><div class="chart"><svg viewBox="0 0 400 150" preserveAspectRatio="none"><path class="area" d="M0 120 C40 112 70 116 100 100 S160 84 200 80 S270 52 300 56 S360 30 400 20 V150 H0Z"/><path class="ln2" pathLength="1" d="M0 120 C40 112 70 116 100 100 S160 84 200 80 S270 52 300 56 S360 30 400 20"/></svg></div></div><div class="card"><h5>By creator</h5><div class="list"><div class="li"><span class="av" style="background:#b98a6a">LM</span><div class="grow"><b>Lena M.</b><div class="bar"><i style="width:82%"></i></div></div></div><div class="li"><span class="av" style="background:#9a6ab9">AK</span><div class="grow"><b>Ava K.</b><div class="bar"><i style="width:58%"></i></div></div></div><div class="li"><span class="av" style="background:#6a7fb9">SR</span><div class="grow"><b>Sofia R.</b><div class="bar"><i style="width:31%"></i></div></div></div></div></div></div></div>
+                <div class="screen" data-mod="agency" data-cap="Tasks, appointments, the AI assistant, automations and incidents. Sensitive actions taken by an admin become a request the owner accepts or refuses."><div class="s-head"><div><h4>Agency</h4><p>Tasks and operations</p></div><div style="display:flex;gap:6px"><span class="s-btn">New task</span></div></div><div class="s-tabs"><span class="on">Tasks</span><span>Appointments</span><span>AI assistant</span><span>Automations</span><span>Incidents</span></div><div class="grid2"><div class="card"><h5>Approval requests <small>owner</small></h5><div class="list"><div class="li"><div class="grow"><b>Send contract to Chloé D.</b><small>Requested by an agency admin</small></div><span class="s-btn s-btn--2">Refuse</span><span class="s-btn">Accept</span></div><div class="li"><div class="grow"><b>Ad budget · Instagram</b><small>Requested by an agency admin</small></div><span class="s-btn s-btn--2">Refuse</span><span class="s-btn">Accept</span></div></div></div><div class="card"><h5>Automations</h5><div class="list"><div class="li"><div class="grow"><b>Revenue sync</b><small>Every hour</small></div><span class="sw"></span></div><div class="li"><div class="grow"><b>Content request reminders</b><small>Day before deadline</small></div><span class="sw"></span></div><div class="li"><div class="grow"><b>Nightly backup</b><small>21:30</small></div><span class="sw"></span></div><div class="li"><div class="grow"><b>Weekly report</b><small>Friday</small></div><span class="sw off"></span></div></div></div></div></div>
+                <div class="screen" data-mod="settings" data-cap="Roles and permissions per member, two-factor authentication, an encrypted vault for access details and a private Drive per agency."><div class="s-head"><div><h4>Settings</h4><p>Workspace, team and security</p></div><div style="display:flex;gap:6px"></div></div><div class="s-tabs"><span class="on">Workspace and team</span><span>Roles</span><span>Security</span><span>Files and Drive</span><span>Vault</span></div><div class="tiles"><div class="tile"><b>Roles</b><small>Owner, agency admin, team members, each with their own scope.</small></div><div class="tile"><b>Two-factor</b><small>Required for every member of the team.</small></div><div class="tile"><b>Invitations only</b><small>New members choose their own password.</small></div><div class="tile"><b>Vault</b><small>Access details stored encrypted.</small></div><div class="tile"><b>Private files</b><small>Identity documents never leave the private space.</small></div><div class="tile"><b>Audit log</b><small>Every sensitive action is recorded.</small></div></div></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="wrap modules reveal">
+    <div class="modules__bar">
+      <h3 class="h3 fade">Try it yourself. <span class="it">Every module is real.</span></h3>
+      <button class="btn btn--light btn--sm" type="button" id="demo-open">Open full-screen demo <svg class="arr" viewBox="0 0 16 16" aria-hidden="true"><path d="M1 8h13M9 3l5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></button>
+    </div>
+    <div class="tabs" role="tablist" aria-label="Platform modules">
+      <button class="tab" role="tab" type="button" data-mod="today" aria-selected="true">Today</button>
+      <button class="tab" role="tab" type="button" data-mod="creators" aria-selected="false">Creators</button>
+      <button class="tab" role="tab" type="button" data-mod="contracts" aria-selected="false">Contracts</button>
+      <button class="tab" role="tab" type="button" data-mod="content" aria-selected="false">Content</button>
+      <button class="tab" role="tab" type="button" data-mod="publishing" aria-selected="false">Publishing</button>
+      <button class="tab" role="tab" type="button" data-mod="messages" aria-selected="false">Messages</button>
+      <button class="tab" role="tab" type="button" data-mod="links" aria-selected="false">Link pages</button>
+      <button class="tab" role="tab" type="button" data-mod="numbers" aria-selected="false">Performance</button>
+      <button class="tab" role="tab" type="button" data-mod="agency" aria-selected="false">Operations</button>
+      <button class="tab" role="tab" type="button" data-mod="settings" aria-selected="false">Security</button>
+    </div>
+    <div class="modules__cap">
+      <p id="mod-cap" aria-live="polite"></p>
+      <span class="demo-tag" style="color:var(--muted-d)">Names and figures are fictional</span>
+    </div>
+  </div>
+
+  <div class="wrap platform__claim reveal">
+    <h2 class="h2"><span class="ln"><span>Designed for control.</span></span><span class="ln"><span class="it">Built for growth.</span></span></h2>
+    <div class="side fade d2">
+      <p>Our platform lets us centralise our organisation, follow every activity as it happens and work with a complete view of each collaboration. Nothing depends on a spreadsheet, a memory or a lost message.</p>
+      <p class="stamp"><svg viewBox="0 0 360 210" aria-hidden="true"><use href="#a-sym"/></svg>Proprietary technology. Developed for our ecosystem.</p>
+    </div>
+  </div>
+</section>
+
+<!-- 06 · APPROCHE : ligne graphique qui se trace au défilement -->
+<section class="sec approach" id="approach" aria-labelledby="appr-t">
+  <div class="wrap">
+    <div class="sec__head reveal">
+      <p class="eyebrow fade">05 · Our approach</p>
+      <h2 class="h2" id="appr-t"><span class="ln"><span>A different way</span></span><span class="ln"><span class="it">to build.</span></span></h2>
+      <p class="lead fade d2">Four stages, in this order, for every creator. No shortcuts and no copy-paste plans.</p>
+    </div>
+    <div class="road" id="road">
+      <div class="road__line" aria-hidden="true"><i></i></div>
+      <article class="step"><span class="step__n">01</span><h3 class="step__t"><span>Discover</span></h3><p class="step__p">Understand each creator’s profile, ambitions and objectives, and what she does not want to do.<small>Application · First call · Identity and age check</small></p></article>
+      <article class="step"><span class="step__n">02</span><h3 class="step__t"><span>Strategize</span></h3><p class="step__p">Define a positioning, a strategy and a development plan, written down and shared.<small>Positioning · Content plan · Contract</small></p></article>
+      <article class="step"><span class="step__n">03</span><h3 class="step__t"><span>Develop</span></h3><p class="step__p">Put in place the tools, the processes and the support: accounts, link page, content requests, publishing calendar.<small>Onboarding · Personal space · Publishing</small></p></article>
+      <article class="step"><span class="step__n">04</span><h3 class="step__t"><span>Optimize</span></h3><p class="step__p">Follow performance, analyse the results and keep improving the strategy, week after week.<small>Revenue · Audience goals · Reports</small></p></article>
+    </div>
+  </div>
+</section>
+
+<!-- 07 · CONFIANCE : section sérieuse, engagements qui s'allument un à un -->
+<section class="sec trust" aria-labelledby="trust-t">
+  <div class="wrap trust__grid">
+    <div class="trust__left reveal">
+      <p class="eyebrow fade">06 · Confidentiality</p>
+      <h2 class="h2" id="trust-t"><span class="ln"><span>Built on</span></span><span class="ln"><span class="it">trust.</span></span></h2>
+      <p class="lead fade d2">In our work, discretion is not an option. It is designed into how we operate, and into the software we built.</p>
+      <div class="trust__img fade d3"><img src="img/v4-stairs-1200.webp" alt="" loading="lazy" width="1200" height="675" data-par=".1"></div>
+    </div>
+    <ol class="vows">
+      <li class="vow"><small>01</small><h3>Confidentiality</h3><p>Your files, documents and identity are kept private. Nothing about you is ever published without your agreement.</p></li>
+      <li class="vow"><small>02</small><h3>Professionalism</h3><p>A written management contract, signed electronically with a full audit trail, so both sides know exactly where they stand.</p></li>
+      <li class="vow"><small>03</small><h3>Structured operations</h3><p>Every request, task and deadline is tracked. Sensitive actions require the approval of the agency owner.</p></li>
+      <li class="vow"><small>04</small><h3>Respectful collaboration</h3><p>Adults only: age and identity are verified before any contract. Your limits are written down and respected.</p></li>
+      <li class="vow"><small>05</small><h3>Transparent communication</h3><p>One link to your personal space, clear requests, real answers. You always know what is expected and why.</p></li>
     </ol>
   </div>
 </section>
 
-<!-- DISCRÉTION -->
-<section class="discretion" id="discretion" aria-labelledby="disc-t">
-  <figure class="discretion__img">
-    <img src="img/sapphire.webp" width="1000" height="1334" loading="lazy" alt="A cut sapphire resting on dark velvet beside a block of marble">
-  </figure>
-  <div class="discretion__body">
-    <h2 id="disc-t" class="h2 h2--light" data-reveal>Discretion <em>guaranteed.</em></h2>
-    <p class="discretion__lede" data-reveal data-delay="120">Some creators show their face, some never will. Both are welcome, and how visible you are is always your decision.</p>
-    <ul class="pillars" data-stagger="120">
-      <li><h3>Your identity stays yours</h3><p>Nothing about you is shared without your clear agreement.</p></li>
-      <li><h3>Private by design</h3><p>Your application goes straight to our team. After that, we talk one to one. No mailing lists.</p></li>
-      <li><h3>Your limits, respected</h3><p>What you do and do not want to share is agreed with you from the start.</p></li>
-    </ul>
-  </div>
-</section>
-
-<!-- CANDIDATURE -->
-<section class="apply" id="apply" aria-labelledby="apply-t">
-  <div class="apply__intro">
-    <p class="mark mark--light" aria-hidden="true">ANORA</p>
-    <h2 id="apply-t" class="apply__title" data-split>Now accepting <em>new talent.</em></h2>
-    <p class="apply__lede" data-reveal>New to OnlyFans or already earning, tell us about you. Every application is read by our team, in confidence.</p>
-    <p class="apply__age" data-reveal>Adult creators only, 18+.</p>
-  </div>
-
-  <div class="card card--cta" data-reveal="scale">
-    <p class="card__eyebrow">OnlyFans creator application</p>
-    <h3 class="card__title">Ten questions. <em>Three minutes.</em></h3>
-    <p class="card__text">Available in English, Français, Español, Português, Deutsch, Italiano, Русский, Türkçe, العربية and 中文. Your answers go straight to our team, privately.</p>
-    <a class="btn btn--sapphire" href="apply.html">
-      <span>Become a creator</span>
-      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"/></svg>
-    </a>
-    <p class="card__dm">Prefer to talk first? DM <strong>“JOIN”</strong> on <a href="https://ig.me/m/anora.lu" target="_blank" rel="noopener">Instagram</a> or <a href="https://t.me/anora_lu" target="_blank" rel="noopener">Telegram</a>.</p>
+<!-- 08 · RECRUTEMENT : conversion principale -->
+<section class="join" id="opportunities" aria-labelledby="join-t">
+  <div class="join__img" aria-hidden="true"><img src="img/v4-corridor-1200.webp" alt="" loading="lazy" width="1200" height="1600" data-par=".12"></div>
+  <div class="wrap">
+    <div class="join__in reveal">
+      <p class="eyebrow fade">07 · Opportunities</p>
+      <h2 class="h2" id="join-t"><span class="ln"><span>Your next chapter</span></span><span class="ln"><span class="it">starts here.</span></span></h2>
+      <p class="lead fade d2">Whether you’re just getting started or ready to take your existing business further, ANORA provides the structure, strategy and support to help you move forward.</p>
+      <ol class="path fade d3">
+        <li><b>01</b><span>Apply in five minutes</span><small>A private application in ten languages. Your answers go only to our team.</small></li>
+        <li><b>02</b><span>We talk</span><small>We review every application ourselves and come back to you for a first call.</small></li>
+        <li><b>03</b><span>We build together</span><small>Age and identity check, a clear contract, then your onboarding.</small></li>
+      </ol>
+      <div class="join__cta fade d4">
+        <a class="btn btn--light magnetic" href="apply.html">Apply to ANORA <svg class="arr" viewBox="0 0 16 16" aria-hidden="true"><path d="M1 8h13M9 3l5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></a>
+        <a class="link-u" href="https://t.me/anora_lu" target="_blank" rel="noopener">Prefer to talk first? Telegram</a>
+      </div>
+      <p class="join__note fade d4">18+ only. No promises of income and no guaranteed results: we commit to the work, the structure and the support. Questions: <a href="mailto:hello@anora.lu">hello@anora.lu</a></p>
+    </div>
   </div>
 </section>
 
 </main>
 
-<footer class="foot">
-  <p class="mark mark--light foot__mark" aria-hidden="true">ANORA</p>
-  <p class="foot__tag">OnlyFans management agency · OFM</p>
-  <ul class="foot__social">
-    <li><a class="ns-link" href="https://www.instagram.com/anora.lu/" target="_blank" rel="noopener">Instagram</a></li>
-    <li><a class="ns-link" href="https://www.tiktok.com/@anora.lu" target="_blank" rel="noopener">TikTok</a></li>
-    <li><a class="ns-link" href="https://x.com/anora_lu" target="_blank" rel="noopener">X</a></li>
-    <li><a class="ns-link" href="https://t.me/anoralu" target="_blank" rel="noopener">Telegram channel</a></li>
-  </ul>
-  <p class="foot__small">© 2026 ANORA AGENCY · Luxembourg · Worldwide<br>No cookies, no tracking. Applications are sent privately to ANORA AGENCY. Imagery is AI-generated.</p>
+<footer class="foot" id="contact">
+  <div class="wrap">
+    <div class="foot__top">
+      <div class="foot__tag">
+        <p>Creator Management.<br><span class="it">Strategy. Technology.</span></p>
+        <a class="btn magnetic" href="apply.html">Apply Now <svg class="arr" viewBox="0 0 16 16" aria-hidden="true"><path d="M1 8h13M9 3l5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></a>
+      </div>
+      <div class="foot__col">
+        <h4>Agency</h4>
+        <ul><li><a href="#about">About</a></li><li><a href="#approach">Our Approach</a></li><li><a href="#technology">Technology</a></li><li><a href="apply.html">Apply</a></li></ul>
+      </div>
+      <div class="foot__col">
+        <h4>Contact</h4>
+        <ul><li><a href="mailto:hello@anora.lu">hello@anora.lu</a></li><li><a href="https://www.instagram.com/anora.lu/" target="_blank" rel="noopener">Instagram</a></li><li><a href="https://www.tiktok.com/@anora.lu" target="_blank" rel="noopener">TikTok</a></li><li><a href="https://x.com/anora_lu" target="_blank" rel="noopener">X</a></li><li><a href="https://t.me/anoralu" target="_blank" rel="noopener">Telegram</a></li></ul>
+      </div>
+      <div class="foot__col">
+        <h4>Legal</h4>
+        <ul><li><a href="privacy.html">Privacy Policy</a></li><li><a href="terms.html">Terms &amp; Conditions</a></li></ul>
+      </div>
+    </div>
+    <a class="foot__mark" href="#top" aria-label="ANORA AGENCY, back to top">
+      <svg viewBox="0 0 360 260" aria-hidden="true"><g class="word"><path class="mono" d="M0 210V110C0 45 75 0 180 0C285 0 360 45 360 110V210H252V160C214 148 190 150 168 164C150 176 130 184 108 176V210Z M108 120C130 128 150 120 168 108C190 94 214 92 252 104V100C252 82 222 68 180 68C138 68 108 82 108 106Z" fill-rule="evenodd"/><path transform="translate(1 232)" d="M19.35685210312076 22.244233378561738H9.042062415196744L7.104477611940299 28.0H0.9877883310719132L10.979647218453188 0.0H17.59023066485753L27.506105834464044 28.0H21.16146540027137ZM17.723202170963365 17.419267299864316 14.227951153324288 6.401628222523744 10.618724559023066 17.419267299864316ZM86.54219810040705 27.316146540027137Q84.22469470827679 28.740841248303933 80.84341926729985 28.740841248303933Q75.2776119402985 28.740841248303933 71.72537313432835 24.884667571234736Q68.02116689280868 21.009497964721845 68.02116689280868 14.284938941655358Q68.02116689280868 7.4843962008141105 71.76336499321573 3.381275440976932Q75.50556309362278 -0.7218453188602432 81.66024423337856 -0.7218453188602432Q86.99810040705563 -0.7218453188602432 90.23690637720489 1.9850746268656714Q93.47571234735413 4.691994572591586 93.9506105834464 8.738127544097694H88.19484396200814Q87.52998643147896 5.869742198100408 84.94654002713703 4.72998643147897Q83.50284938941655 4.103120759837179 81.73622795115332 4.103120759837179Q78.35495251017639 4.103120759837179 76.17991858887382 6.658073270013569Q74.00488466757123 9.213025780189959 74.00488466757123 14.341926729986431Q74.00488466757123 19.508819538670284 76.36037991858888 21.655359565807327Q78.7158751696065 23.80189959294437 81.71723202170963 23.80189959294437Q84.66160108548168 23.80189959294437 86.54219810040705 22.101763907734057Q88.42279511533242 20.401628222523744 88.85970149253731 17.6472184531886H82.3820895522388V12.974219810040706H94.04559023066486V28.0H90.17042062415196L89.58154681139754 24.504748982360923Q87.89090909090908 26.49932157394844 86.54219810040705 27.316146540027137ZM157.431750339213 15.766621438263229H143.8306648575305V22.96607869742198H159.33134328358207V28.0H138.11289009497963V0.0H158.6474898236092V4.957937584803258H143.8306648575305V10.903663500678427H157.431750339213ZM224.8450474898236 28.0H218.99430122116686L207.55875169606512 8.111261872455902V28.0H202.1069199457259V0.0H208.24260515603797L219.3932157394844 19.54681139755767V0.0H224.8450474898236ZM288.36417910447756 25.91044776119403Q285.22985074626865 28.778833107191318 280.3478968792401 28.778833107191318Q274.3071913161465 28.778833107191318 270.8499321573948 24.903663500678427Q267.3926729986431 21.009497964721845 267.3926729986431 14.227951153324288Q267.3926729986431 6.8955223880597 271.3248303934871 2.925373134328357Q274.7440976933514 -0.5318860244233399 280.0249660786974 -0.5318860244233399Q287.0914518317503 -0.5318860244233399 290.3587516960651 4.103120759837179Q292.16336499321574 6.705563093622796 292.29633649932157 9.327001356852104H286.44559023066483Q285.8757123473541 7.313432835820894 284.9829036635007 6.287652645861602Q283.38724559023063 4.464043419267298 280.2529172320217 4.464043419267298Q277.06160108548164 4.464043419267298 275.2189959294436 7.037991858887381Q273.37639077340566 9.611940298507463 273.37639077340566 14.322930800542741Q273.37639077340566 19.03392130257802 275.3234735413839 21.379918588873814Q277.27055630936223 23.725915875169605 280.27191316146536 23.725915875169605Q283.34925373134325 23.725915875169605 284.963907734057 21.712347354138398Q285.85671641791043 20.62957937584803 286.44559023066483 18.4640434192673H292.2393487109905Q291.4795115332428 23.042062415196742 288.36417910447756 25.91044776119403ZM357.62008141112614 0.0 348.2550881953867 17.476255088195387V28.0H342.40434192672996V17.476255088195387L332.7164179104477 0.0H339.6119402985074L345.4246947082768 12.195386702849389L350.9905020352781 0.0Z"/></g></svg>
+    </a>
+    <div class="foot__base">
+      <span><svg class="foot__sym" viewBox="0 0 360 210" aria-hidden="true"><path d="M0 210V110C0 45 75 0 180 0C285 0 360 45 360 110V210H252V160C214 148 190 150 168 164C150 176 130 184 108 176V210Z M108 120C130 128 150 120 168 108C190 94 214 92 252 104V100C252 82 222 68 180 68C138 68 108 82 108 106Z" fill-rule="evenodd"/></svg>© 2026 ANORA AGENCY, run by NS Development SARL-S, Luxembourg.</span>
+      <span>Adults only (18+). Independent agency, not affiliated with OnlyFans or any platform.</span>
+    </div>
+  </div>
 </footer>
 </body>
 </html>
