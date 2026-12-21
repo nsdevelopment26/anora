@@ -1,7 +1,7 @@
 /* ANORA · traductions de la page de candidature (10 langues).
    Les réponses à choix gardent une valeur fixe en français (value des boutons dans apply.html). */
 window.ANORA_I18N = {
-  en:{dm_t:"Last step: send it to us.", dm_p:"Your answers are copied. Instagram is opening on our profile: paste them in the message and press send.", dm_btn:"Open Instagram", dm_tg:"Prefer Telegram? Paste them there →", name:"English",
+  en:{dm_t:"Last step: send it to us.", dm_p:"Your answers are copied. Instagram is opening on our profile: paste them in the message and press send.", dm_btn:"Open Instagram", dm_tg:"Prefer Telegram? Paste them there →", name:"English", every:"Curvy or slim, tattooed or not, from anywhere: every woman is welcome. There is no ANORA type.",
     title:"Apply · ANORA AGENCY", back:"Back to the site", kicker:"OnlyFans creator application", t1:"Become", t2:"a creator.",
     intro:"Fill in this form today to join our OnlyFans management agency and take your career further.",
     s1:"About you", s2:"Contact", s3:"Your work", s4:"Last word", stepof:"Step {a} of {b}",
@@ -19,7 +19,7 @@ window.ANORA_I18N = {
     done_t:"Thank you.", done_p:"Your application has reached our team. If your profile is a match, we will contact you by phone or direct message.",
     tg_channel:"Join our Telegram channel", follow:"Follow ANORA on Instagram", err_send:"Something went wrong. Please try again, or DM “JOIN” on Instagram."},
 
-  fr:{dm_t:"Dernière étape : envoie-la-nous.", dm_p:"Tes réponses sont copiées. Instagram s’ouvre sur notre profil : colle-les dans le message et envoie.", dm_btn:"Ouvrir Instagram", dm_tg:"Tu préfères Telegram ? Colle-les ici →", name:"Français",
+  fr:{dm_t:"Dernière étape : envoie-la-nous.", dm_p:"Tes réponses sont copiées. Instagram s’ouvre sur notre profil : colle-les dans le message et envoie.", dm_btn:"Ouvrir Instagram", dm_tg:"Tu préfères Telegram ? Colle-les ici →", name:"Français", every:"Ronde ou fine, tatouée ou non, d’où que tu viennes : toutes les femmes sont les bienvenues. Il n’y a pas de profil type ANORA.",
     title:"Candidature · ANORA AGENCY", back:"Retour au site", kicker:"Candidature créatrice OnlyFans", t1:"Deviens", t2:"créatrice.",
     intro:"Remplis ce formulaire dès aujourd’hui pour rejoindre notre agence OFM et faire évoluer ton OnlyFans.",
     s1:"Toi", s2:"Contact", s3:"Ton activité", s4:"Le mot de la fin", stepof:"Étape {a} sur {b}",
@@ -37,7 +37,7 @@ window.ANORA_I18N = {
     done_t:"Merci.", done_p:"Ta candidature est bien arrivée chez nous. Si ton profil correspond, on te contacte par téléphone ou en message privé.",
     tg_channel:"Rejoins notre canal Telegram", follow:"Suivre ANORA sur Instagram", err_send:"Un problème est survenu. Réessaie, ou envoie « JOIN » en message privé sur Instagram."},
 
-  es:{dm_t:"Último paso: envíanosla.", dm_p:"Tus respuestas están copiadas. Instagram se abre en nuestro perfil: pégalas en el mensaje y envía.", dm_btn:"Abrir Instagram", dm_tg:"¿Prefieres Telegram? Pégalas aquí →", name:"Español",
+  es:{dm_t:"Último paso: envíanosla.", dm_p:"Tus respuestas están copiadas. Instagram se abre en nuestro perfil: pégalas en el mensaje y envía.", dm_btn:"Abrir Instagram", dm_tg:"¿Prefieres Telegram? Pégalas aquí →", name:"Español", every:"Con curvas o delgada, con tatuajes o sin ellos, vengas de donde vengas: todas las mujeres son bienvenidas. No hay un perfil tipo ANORA.",
     title:"Solicitud · ANORA AGENCY", back:"Volver al sitio", kicker:"Solicitud creadora OnlyFans", t1:"Hazte", t2:"creadora.",
     intro:"Rellena este formulario hoy para unirte a nuestra agencia de gestión de OnlyFans y llevar tu carrera más lejos.",
     s1:"Sobre ti", s2:"Contacto", s3:"Tu actividad", s4:"Para terminar", stepof:"Paso {a} de {b}",
@@ -55,7 +55,7 @@ window.ANORA_I18N = {
     done_t:"Gracias.", done_p:"Tu solicitud ha llegado a nuestro equipo. Si tu perfil encaja, te contactaremos por teléfono o mensaje directo.",
     tg_channel:"Únete a nuestro canal de Telegram", follow:"Seguir a ANORA en Instagram", err_send:"Algo salió mal. Inténtalo de nuevo o envía “JOIN” por mensaje directo en Instagram."},
 
-  pt:{dm_t:"Último passo: envia-nos.", dm_p:"As tuas respostas foram copiadas. O Instagram abre no nosso perfil: cola-as na mensagem e envia.", dm_btn:"Abrir o Instagram", dm_tg:"Preferes o Telegram? Cola-as aqui →", name:"Português",
+  pt:{dm_t:"Último passo: envia-nos.", dm_p:"As tuas respostas foram copiadas. O Instagram abre no nosso perfil: cola-as na mensagem e envia.", dm_btn:"Abrir o Instagram", dm_tg:"Preferes o Telegram? Cola-as aqui →", name:"Português", every:"Com curvas ou magra, com tatuagens ou sem, venhas de onde vieres: todas as mulheres são bem-vindas. Não existe um perfil tipo ANORA.",
     title:"Candidatura · ANORA AGENCY", back:"Voltar ao site", kicker:"Candidatura criadora OnlyFans", t1:"Torna-te", t2:"criadora.",
     intro:"Preenche este formulário hoje para entrares na nossa agência de gestão de OnlyFans e fazeres crescer a tua carreira.",
     s1:"Sobre ti", s2:"Contacto", s3:"A tua atividade", s4:"Para terminar", stepof:"Passo {a} de {b}",
@@ -73,7 +73,7 @@ window.ANORA_I18N = {
     done_t:"Obrigado.", done_p:"A tua candidatura chegou à nossa equipa. Se o teu perfil corresponder, contactamos-te por telefone ou mensagem privada.",
     tg_channel:"Junta-te ao nosso canal no Telegram", follow:"Seguir a ANORA no Instagram", err_send:"Algo correu mal. Tenta de novo, ou envia “JOIN” por mensagem privada no Instagram."},
 
-  de:{dm_t:"Letzter Schritt: schick sie uns.", dm_p:"Deine Antworten sind kopiert. Instagram öffnet sich auf unserem Profil: füge sie in die Nachricht ein und sende sie.", dm_btn:"Instagram öffnen", dm_tg:"Lieber Telegram? Dort einfügen →", name:"Deutsch",
+  de:{dm_t:"Letzter Schritt: schick sie uns.", dm_p:"Deine Antworten sind kopiert. Instagram öffnet sich auf unserem Profil: füge sie in die Nachricht ein und sende sie.", dm_btn:"Instagram öffnen", dm_tg:"Lieber Telegram? Dort einfügen →", name:"Deutsch", every:"Kurvig oder schlank, tätowiert oder nicht, egal woher du kommst: Jede Frau ist willkommen. Es gibt keinen ANORA-Typ.",
     title:"Bewerbung · ANORA AGENCY", back:"Zurück zur Website", kicker:"Bewerbung als OnlyFans-Creatorin", t1:"Werde", t2:"Creatorin.",
     intro:"Fülle dieses Formular noch heute aus, um unserer OnlyFans-Management-Agentur beizutreten und deine Karriere voranzubringen.",
     s1:"Über dich", s2:"Kontakt", s3:"Deine Arbeit", s4:"Zum Schluss", stepof:"Schritt {a} von {b}",
@@ -91,7 +91,7 @@ window.ANORA_I18N = {
     done_t:"Danke.", done_p:"Deine Bewerbung ist bei unserem Team angekommen. Wenn dein Profil passt, melden wir uns telefonisch oder per Direktnachricht.",
     tg_channel:"Tritt unserem Telegram-Kanal bei", follow:"ANORA auf Instagram folgen", err_send:"Etwas ist schiefgelaufen. Versuche es erneut oder schreib „JOIN“ per DM auf Instagram."},
 
-  it:{dm_t:"Ultimo passo: inviacela.", dm_p:"Le tue risposte sono copiate. Instagram si apre sul nostro profilo: incollale nel messaggio e invia.", dm_btn:"Apri Instagram", dm_tg:"Preferisci Telegram? Incollale qui →", name:"Italiano",
+  it:{dm_t:"Ultimo passo: inviacela.", dm_p:"Le tue risposte sono copiate. Instagram si apre sul nostro profilo: incollale nel messaggio e invia.", dm_btn:"Apri Instagram", dm_tg:"Preferisci Telegram? Incollale qui →", name:"Italiano", every:"Formosa o magra, tatuata o no, da qualunque parte tu venga: ogni donna è la benvenuta. Non esiste un tipo ANORA.",
     title:"Candidatura · ANORA AGENCY", back:"Torna al sito", kicker:"Candidatura creator OnlyFans", t1:"Diventa", t2:"creator.",
     intro:"Compila questo modulo oggi stesso per entrare nella nostra agenzia di gestione OnlyFans e far crescere il tuo percorso.",
     s1:"Su di te", s2:"Contatti", s3:"La tua attività", s4:"Per finire", stepof:"Passo {a} di {b}",
@@ -109,7 +109,7 @@ window.ANORA_I18N = {
     done_t:"Grazie.", done_p:"La tua candidatura è arrivata al nostro team. Se il tuo profilo è adatto, ti contatteremo per telefono o messaggio privato.",
     tg_channel:"Unisciti al nostro canale Telegram", follow:"Segui ANORA su Instagram", err_send:"Qualcosa è andato storto. Riprova, oppure scrivi “JOIN” in DM su Instagram."},
 
-  ru:{dm_t:"Последний шаг: отправь нам.", dm_p:"Твои ответы скопированы. Instagram откроется на нашем профиле: вставь их в сообщение и отправь.", dm_btn:"Открыть Instagram", dm_tg:"Удобнее Telegram? Вставь их туда →", name:"Русский",
+  ru:{dm_t:"Последний шаг: отправь нам.", dm_p:"Твои ответы скопированы. Instagram откроется на нашем профиле: вставь их в сообщение и отправь.", dm_btn:"Открыть Instagram", dm_tg:"Удобнее Telegram? Вставь их туда →", name:"Русский", every:"С пышными формами или стройная, с татуировками или без, откуда бы ты ни была: мы рады каждой. Никакого «типажа ANORA» нет.",
     title:"Анкета · ANORA AGENCY", back:"Вернуться на сайт", kicker:"Анкета креатора OnlyFans", t1:"Стань", t2:"креатором.",
     intro:"Заполни эту анкету сегодня, чтобы присоединиться к нашему агентству по управлению OnlyFans и вывести карьеру на новый уровень.",
     s1:"О тебе", s2:"Контакты", s3:"Твоя работа", s4:"В завершение", stepof:"Шаг {a} из {b}",
@@ -127,7 +127,7 @@ window.ANORA_I18N = {
     done_t:"Спасибо.", done_p:"Твоя анкета получена. Если твой профиль нам подходит, мы свяжемся с тобой по телефону или в личных сообщениях.",
     tg_channel:"Подписаться на наш канал в Telegram", follow:"Подписаться на ANORA в Instagram", err_send:"Что-то пошло не так. Попробуй ещё раз или напиши «JOIN» в Instagram."},
 
-  tr:{dm_t:"Son adım: bize gönder.", dm_p:"Yanıtların kopyalandı. Instagram profilimizde açılıyor: mesaja yapıştır ve gönder.", dm_btn:"Instagram’ı aç", dm_tg:"Telegram mı tercih edersin? Oraya yapıştır →", name:"Türkçe",
+  tr:{dm_t:"Son adım: bize gönder.", dm_p:"Yanıtların kopyalandı. Instagram profilimizde açılıyor: mesaja yapıştır ve gönder.", dm_btn:"Instagram’ı aç", dm_tg:"Telegram mı tercih edersin? Oraya yapıştır →", name:"Türkçe", every:"Dolgun ya da ince, dövmeli ya da dövmesiz, nereden gelirsen gel: her kadın aramıza davetli. ANORA tipi diye bir şey yok.",
     title:"Başvuru · ANORA AGENCY", back:"Siteye dön", kicker:"OnlyFans içerik üreticisi başvurusu", t1:"İçerik üreticisi", t2:"ol.",
     intro:"OnlyFans yönetim ajansımıza katılmak ve kariyerini büyütmek için bu formu bugün doldur.",
     s1:"Hakkında", s2:"İletişim", s3:"Çalışman", s4:"Son söz", stepof:"Adım {a} / {b}",
@@ -145,7 +145,7 @@ window.ANORA_I18N = {
     done_t:"Teşekkürler.", done_p:"Başvurun ekibimize ulaştı. Profilin uygunsa seninle telefonla veya özel mesajla iletişime geçeceğiz.",
     tg_channel:"Telegram kanalımıza katıl", follow:"ANORA’yı Instagram’da takip et", err_send:"Bir sorun oluştu. Tekrar dene ya da Instagram’dan “JOIN” yaz."},
 
-  ar:{dm_t:"الخطوة الأخيرة: أرسليه إلينا.", dm_p:"تم نسخ إجاباتكِ. يُفتح Instagram على حسابنا: الصقيها في الرسالة واضغطي إرسال.", dm_btn:"فتح Instagram", dm_tg:"تفضّلين Telegram؟ الصقيها هناك ←", name:"العربية", dir:"rtl",
+  ar:{dm_t:"الخطوة الأخيرة: أرسليه إلينا.", dm_p:"تم نسخ إجاباتكِ. يُفتح Instagram على حسابنا: الصقيها في الرسالة واضغطي إرسال.", dm_btn:"فتح Instagram", dm_tg:"تفضّلين Telegram؟ الصقيها هناك ←", name:"العربية", every:"ممتلئة أو نحيفة، بوشوم أو بدونها، ومن أي مكان كنتِ: كل امرأة مرحّب بها. لا يوجد نموذج واحد لـ ANORA.", dir:"rtl",
     title:"طلب الانضمام · ANORA AGENCY", back:"العودة إلى الموقع", kicker:"طلب انضمام صانعة محتوى OnlyFans", t1:"كوني", t2:"صانعة محتوى.",
     intro:"املئي هذا النموذج اليوم للانضمام إلى وكالتنا لإدارة OnlyFans وتطوير مسيرتكِ.",
     s1:"عنكِ", s2:"التواصل", s3:"عملكِ", s4:"كلمة أخيرة", stepof:"الخطوة {a} من {b}",
@@ -163,7 +163,7 @@ window.ANORA_I18N = {
     done_t:"شكراً لكِ.", done_p:"وصل طلبكِ إلى فريقنا. إذا كان ملفكِ مناسباً، سنتواصل معكِ عبر الهاتف أو الرسائل الخاصة.",
     tg_channel:"انضمي إلى قناتنا على Telegram", follow:"تابعي ANORA على Instagram", err_send:"حدث خطأ ما. حاولي مرة أخرى، أو أرسلي “JOIN” في رسالة خاصة على Instagram."},
 
-  zh:{dm_t:"最后一步：发给我们。", dm_p:"你的回答已复制。Instagram 将打开我们的主页：把回答粘贴到私信中并发送。", dm_btn:"打开 Instagram", dm_tg:"更喜欢 Telegram？粘贴到这里 →", name:"中文",
+  zh:{dm_t:"最后一步：发给我们。", dm_p:"你的回答已复制。Instagram 将打开我们的主页：把回答粘贴到私信中并发送。", dm_btn:"打开 Instagram", dm_tg:"更喜欢 Telegram？粘贴到这里 →", name:"中文", every:"无论丰满还是纤瘦，有没有纹身，来自哪里：我们欢迎每一位女性。ANORA 没有固定的“标准形象”。",
     title:"申请 · ANORA AGENCY", back:"返回网站", kicker:"OnlyFans 创作者申请", t1:"成为", t2:"创作者。",
     intro:"今天就填写这份表格，加入我们的 OnlyFans 经纪管理公司，让你的事业更进一步。",
     s1:"关于你", s2:"联系方式", s3:"你的创作", s4:"最后", stepof:"第 {a} 步，共 {b} 步",
